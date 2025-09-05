@@ -4,9 +4,9 @@
 This wiki hosts our Kickstarter projects. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
 ## Instructions
-1. Create a new page from the wiki menu.
+1. Create a new page from the wiki menu (using the green "new page" button at the top).
 2. Post information in that new page regarding your project.
-3. Edit this home page.
+3. Edit this home page to include your proposal:
 * Add a new line at the bottom of the numbered list with your idea.
 * Link that line to your new page by putting the name in double brackets
 * Put 1 (or more) followers in the right column. 
