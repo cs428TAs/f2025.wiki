@@ -4,3 +4,6 @@ This application is a place where people can start or join book clubs, achieve r
 
 ## Summary of features
 Start book club, join book club, make goals for club, reading incentives system that gamifies reading books socially, discussion channels, etc.
+
+## Technologies
+Lots of options for this and honestly lots of possible features or directions this could go.
