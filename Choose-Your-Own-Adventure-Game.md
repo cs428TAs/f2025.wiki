@@ -1,6 +1,6 @@
 # Choose your own adventure browser game
 ## Pitch
-Do you want to make a playable game but have no idea how to do animations or graphics or real time events? Do you have a creative itch to tell a well-written story? Me too! So why not help me make a simple, text-based choose your own adventure game? Think "Minecraft story mode" or "TellTale's walking dead", but way less cool and also in a browser!
+Do you want to make a playable game but have no idea how to do animations or graphics or action? Do you have a creative itch to tell a well-written story? Me too! So why not help me make a simple, text-based choose your own adventure game? Think *Minecraft Story Mode* or TellTale's *The Walking Dead*, but way less cool and also in a browser!
 
 ## Summary of features (optional)
 - Expansive dialogue trees
