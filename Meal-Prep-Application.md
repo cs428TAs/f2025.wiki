@@ -11,3 +11,5 @@ This project would be fun, open-ended, and practical, offering users a way to re
 
 # Implementation
 Implementation deals are up to the creators of the project but I imagine it being built on a traditional stack (Linux, Apache, MySQL) with a React/JavaScript frontend and a Python backend. Recommendations could come from Pinterest API, AI or another tools I may not be thinking of.
+
+Ethan Wagstaff
