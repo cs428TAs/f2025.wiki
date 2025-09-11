@@ -27,4 +27,4 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Example]]                                       | 0
 3   | [[Foobar]]                                        | 1
 4   | [[Rate My Bowl (Yelp but for Public Restrooms)]]  | 1 
-5   | [[Meal Prep Application]]                         | 4
+5   | [[Meal Prep Application]]                         | 1
