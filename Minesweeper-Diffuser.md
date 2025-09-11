@@ -7,3 +7,5 @@ You'd have a moveable 3D model that you could see all angles and numbers for. Th
 
 ## Possible Architectures
 The front-end would handle rendering the shape and monitoring the player. There could be a web socket for players collaborating. There'd be some general login and profile/scoring info stored using REST endpoints and SQL. 
+
+Idea: Ethan Moreno
