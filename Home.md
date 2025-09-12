@@ -29,3 +29,4 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Rate My Bowl (Yelp but for Public Restrooms)]]  | 1 
 5   | [[Meal Prep Application]]                         | 1
 6   | [[Choose Your Own Adventure Game]]                | 1
+7   | [[App for Starving Student Card]]                 | 1
