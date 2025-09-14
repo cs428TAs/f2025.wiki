@@ -30,3 +30,5 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Meal Prep Application]]                         | 1
 6   | [[Choose Your Own Adventure Game]]                | 1
 7   | [[Map for starving student card]]                 | 1
+8   | [[Automated Webinar Recorder]]                 | 1
+
