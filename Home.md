@@ -40,4 +40,4 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Incentive-Book-Club]]                           | 1
 16  | [[Climb the World (Stairstep Tracker)]]           | 1
 17  | [[Web Route Visualizer]]                          | 1
-18  | [[Set-and-Forget Reminders (Email/SMS)]]          | 1
+18  | [[Set‐and‐Forget Reminders (Email & SMS)]]        | 1
