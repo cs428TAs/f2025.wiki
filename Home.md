@@ -46,3 +46,4 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Point and Click Escape Room Game]]              | 1
 22  | [[IronShare]]                                     | 1
 23  | [[Multi‐use Game Score Keeper App]]                                     | 1
+24  | [[Scalable CLI‐First URL Shortener]]              | 1
