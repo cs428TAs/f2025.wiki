@@ -42,3 +42,4 @@ After the deadline for proposals are in, students will put their names on lists 
 17  | [[Web Route Visualizer]]                          | 1
 18  | [[Set‐and‐Forget Reminders (Email & SMS)]]        | 1
 19  | [[Gospel Library Chrome Extension]]               | 1
+20  | [[Email Cleanup Helper]]                          | 1
