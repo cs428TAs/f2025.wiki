@@ -1,7 +1,7 @@
 # Scalable CLI-First URL Shortener (ShortenCLI?)
 
 ## Pitch  
-This project will develop a cloud-hosted URL shortener demonstrating principles of scalability with a polished **command-line interface (CLI)**. This gives developers and teams a fast, scriptable, and reliable way to generate and manage short links at scale, while learning the fundamentals of cloud scalability.  
+This project will develop a cloud-hosted URL shortener demonstrating principles of scalability with a polished **command-line interface (CLI)**. This gives developers and teams a fast, scriptable, and reliable way to generate and manage short links at scale, while practicing the fundamentals of cloud scalability.  
 
 ## Summary of features  
 - **Shorten links instantly**: Generate unique, collision-resistant short URLs.  
