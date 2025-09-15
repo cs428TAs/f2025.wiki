@@ -38,4 +38,5 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Minesweeper-Diffuser]]                          | 1
 14  | [[Melda-or-perhaps-Zeltroid]]                     | 1
 15  | [[Incentive-Book-Club]]                           | 1
+15  | [[Climb the World (Stairstep Tracker)]]           | 1
 
