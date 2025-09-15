@@ -33,3 +33,9 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Automated Webinar Recorder]]                    | 1
 9   | [[Game : Rock‐Paper‐Scissors]]                    | 1
 10  | [[SMART Goal AI Assistant (Phone)]]               | 1
+11  | [[AI-Translator]]                                 | 1
+12  | [[Semi‐Exotic-Fruit-APIs]]                        | 1
+13  | [[Minesweeper-Diffuser]]                          | 1
+14  | [[Melda-or-perhaps-Zeltroid]]                     | 1
+15  | [[Incentive-Book-Club]]                           | 1
+
