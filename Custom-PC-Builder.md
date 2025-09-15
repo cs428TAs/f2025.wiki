@@ -1,0 +1,2 @@
+A website that allows you to pick your own computer parts and checks if they are compatiable. Provide a estimated price for it too. I can also offer building option based on your need. 
+Idea by Bowen Liu. 
