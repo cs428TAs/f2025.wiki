@@ -1,0 +1,7 @@
+# Point and Click Escape Room Game
+
+There are probably thousands of point and click escape games online, but it would be fun to build a simple version as a team. For those who are unfamiliar, this type of game is a simple logic game where players are in "rooms" and need to gather items (such as keys or tools), solve logic puzzles, and figure out how to escape.
+
+I envision the game being very simple as far as graphics go (unless anyone really wanted to go for some hard core graphics). The game would need to track a user's inventory and the state of the game (which room a user is in, what part of that room have been "solved", etc.). Ideally, the user would also be able to sign in and save their progress, as well.
+
+I am not sure which technologies would be most useful for a project like this, so any suggestions are welcome!
