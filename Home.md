@@ -47,3 +47,4 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[IronShare]]                                     | 1
 23  | [[Multi‐use Game Score Keeper App]]                                     | 1
 24  | [[BYU Learning Suite Exam Reloader]]              | 1
+25  | [[Custom PC Builder]]                             | 1
