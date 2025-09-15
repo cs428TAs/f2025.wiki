@@ -43,3 +43,4 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Set‐and‐Forget Reminders (Email & SMS)]]        | 1
 19  | [[Gospel Library Chrome Extension]]               | 1
 20  | [[Email Cleanup Helper]]                          | 1
+21  | [[Point and Click Escape Room Game]]              | 1
