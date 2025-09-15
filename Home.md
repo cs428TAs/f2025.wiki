@@ -41,3 +41,4 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Climb the World (Stairstep Tracker)]]           | 1
 17  | [[Web Route Visualizer]]                          | 1
 18  | [[Set‐and‐Forget Reminders (Email & SMS)]]        | 1
+19  | [[Gospel Library Chrome Extension]]               | 1
