@@ -11,8 +11,8 @@ This application is a place where people can start or join book clubs, achieve r
 Lots of options for this and honestly lots of possible features or directions this could go.
 
 ## Team Members
-Taylor Aydelotte
-Trevor Bond
-Koby Cutler
-Justin Strommen
-Mark Usevitch
+Taylor Aydelotte  
+Trevor Bond  
+Koby Cutler  
+Justin Strommen  
+Mark Usevitch  
