@@ -23,28 +23,29 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                                      | 0
-2   | [[Example]]                                       | 0
-3   | [[Foobar]]                                        | 1
-4   | [[Rate My Bowl (Yelp but for Public Restrooms)]]  | 1 
-5   | [[Meal Prep Application]]                         | 1
-6   | [[Choose Your Own Adventure Game]]                | 1
-7   | [[Map for starving student card]]                 | 1
-8   | [[Automated Webinar Recorder]]                    | 1
-9   | [[Game : Rock‐Paper‐Scissors]]                    | 1
-10  | [[SMART Goal AI Assistant (Phone)]]               | 1
-11  | [[AI-Translator]]                                 | 1
-12  | [[Semi‐Exotic-Fruit-APIs]]                        | 1
-13  | [[Minesweeper-Diffuser]]                          | 1
-14  | [[Melda-or-perhaps-Zeltroid]]                     | 1
-15  | [[Incentive-Book-Club]]                           | 1
-16  | [[Climb the World (Stairstep Tracker)]]           | 1
-17  | [[Web Route Visualizer]]                          | 1
-18  | [[Set‐and‐Forget Reminders (Email & SMS)]]        | 1
-19  | [[Gospel Library Chrome Extension]]               | 1
-20  | [[Email Cleanup Helper]]                          | 1
-21  | [[Point and Click Escape Room Game]]              | 1
-22  | [[IronShare]]                                     | 1
-23  | [[Multi‐use Game Score Keeper App]]                                     | 1
-24  | [[BYU Learning Suite Exam Reloader]]              | 1
-25  | [[Custom PC Builder]]                             | 1
+1   | [[Incentive-Book-Club]]                           | 5
+2   | [[IronShare]]                                     | 6
+3   | [[Map for starving student card]]                 | 6
+4   | [[Rate My Bowl (Yelp but for Public Restrooms)]]  | 6 
+5   | [[Meal Prep Application]]                         | 5
+6   | [[Point and Click Escape Room Game]]              | 5
+∞   | Dropped                                           | -
+7   | ~~[[Choose Your Own Adventure Game]]~~            | 0
+8   | ~~[[Automated Webinar Recorder]]~~                | 0
+9   | ~~[[Game : Rock‐Paper‐Scissors]]~~                | 0
+10  | ~~[[SMART Goal AI Assistant (Phone)]]~~           | 0
+11  | ~~[[AI-Translator]]~~                             | 0
+12  | ~~[[Semi‐Exotic-Fruit-APIs]]~~                    | 0
+13  | ~~[[Minesweeper-Diffuser]]~~                      | 0
+14  | ~~[[Melda-or-perhaps-Zeltroid]]~~                 | 0
+15  | ~~[[Frasgird]]~~                                  | 0
+16  | ~~[[Climb the World (Stairstep Tracker)]]~~       | 0
+17  | ~~[[Web Route Visualizer]]~~                      | 0
+18  | ~~[[Set‐and‐Forget Reminders (Email & SMS)]]~~    | 0
+19  | ~~[[Gospel Library Chrome Extension]]~~           | 0
+20  | ~~[[Email Cleanup Helper]]~~                      | 0
+21  | ~~[[Foobar]]~~                                    | 0
+22  | ~~[[Example]]~~                                   | 0
+23  | ~~[[Multi‐use Game Score Keeper App]]~~           | 0
+24  | ~~[[BYU Learning Suite Exam Reloader]]~~          | 0
+25  | ~~[[Custom PC Builder]]~~                         | 0
