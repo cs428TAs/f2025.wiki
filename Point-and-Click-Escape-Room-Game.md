@@ -16,11 +16,11 @@ When I interned last summer, I remember cloning the repository for a project and
 Org Chart
 
 # Team Members
-Nathan Lunceford\n
-Ethan Moreno\n
-Jordan Parr\n
-Merica Rowley\n
-Jonah Thurston\n
+* Nathan Lunceford
+* Ethan Moreno
+* Jordan Parr
+* Merica Rowley
+* Jonah Thurston
 
 # Status Reports
 
