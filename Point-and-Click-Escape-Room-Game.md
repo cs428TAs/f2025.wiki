@@ -16,13 +16,12 @@ When I interned last summer, I remember cloning the repository for a project and
 Org Chart
 
 # Team Members
-Dallin Bowie
-Ren Strauss
-Angel Wheelwright
-Jeremy Payne
-Jared Wilson
-Dallan Adamson
-Colby Lyman
+Nathan Lunceford
+Ethan Moreno
+Jordan Parr
+Merica Rowley
+Jonah Thurston
+
 # Status Reports
 
 # Requirements
