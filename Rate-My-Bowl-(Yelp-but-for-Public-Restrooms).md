@@ -3,8 +3,6 @@
 
 *Rest in That Room*™
 
-Matthew 11:28
-
 ## Pitch
 
 Everyone has been through the pain of having to use a subpar restroom. It always goes the same way: I walk in, have one look at the bathroom, and think "Dang, I should have gone somewhere else. But what's the point? I'm already here". But NO MORE! Now, with this app, and the help of all who contribute ratings, I will finally be able to rest in that room.
