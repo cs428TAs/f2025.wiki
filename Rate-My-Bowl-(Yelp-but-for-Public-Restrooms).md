@@ -20,6 +20,15 @@ In addition, the following general information will be gathered about each restr
 - Type of sink (automatic with a sensor or manual with knobs)
 - Hand-drying options (air blower, paper towel, or both)
 
+## Team
+
+1. **Ethan Alvey**
+2. **Ryan Brinton**
+3. **Preston Corless**
+4. **Keaton Folsom**
+5. **Jisu Song**
+6. **Ethan Wait**
+
 ## Potential Implementation
 
 Keep it simple. Use [Flutter](https://flutter.dev) to develop the frontend, and [Firebase](https://firebase.google.com/) for the backend. This instantly unlocks mobile, web, and potentially desktop as target platforms. Flutter has amazing libraries already for displaying a map with custom widgets on it and for authenticating with Google Firebase, which I imagine would normally be the largest sources of friction in such a project.
