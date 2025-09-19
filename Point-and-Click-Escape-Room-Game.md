@@ -14,11 +14,11 @@ I am not sure which technologies would be most useful for a project like this, s
 Org Chart
 
 # Team Members
-Nathan Lunceford\n
-Ethan Moreno\n
-Jordan Parr\n
-Merica Rowley\n
-Jonah Thurston\n
+Nathan Lunceford
+Ethan Moreno
+Jordan Parr
+Merica Rowley
+Jonah Thurston
 
 # Status Reports
 
