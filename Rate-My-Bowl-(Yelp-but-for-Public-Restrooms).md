@@ -13,6 +13,7 @@ Just what the name implies. Rate, review, and discover public restrooms on the g
 
 - Overall cleanliness (out of 5 stars)
 - Toilet paper quality (out of 5 stars)
+- Number of toilets in the restroom
 - Notes about the restroom (text)
 
 In addition, the following general information will be gathered about each restroom, and asked alongside the reviewing process:
