@@ -11,7 +11,7 @@ Share your workout journey with friends and celebrate the highs! This semester I
 # Possible Architecture
 I envision this being most achievable as a ReactNative App that uses SQL storage for users and data and Object storage for photo and videos
 
-#Team Members
+# Team Members
 
 1. **Cole Strong**
 2. **Matthew Lund**
