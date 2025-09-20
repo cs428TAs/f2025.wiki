@@ -19,5 +19,5 @@ I envision this being most achievable as a ReactNative App that uses SQL storage
 4. **Nicholas Chiang**
 5. **Samuel Galbraith**
 
-#Potential Implementation
+# Potential Implementation
 We are planning to start with a ReactNative app using Expo, initially targeting Apple users for simplicity and wider audience range. We are discussing multiple possible databases to use that will provide us with sufficient storage and possibly provide the authentication architecture for us as well.
