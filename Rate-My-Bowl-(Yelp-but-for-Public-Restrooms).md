@@ -3,18 +3,19 @@
 
 *Rest in That Room*™
 
-## Pitch
+<!--## Pitch
 
-Everyone has been through the pain of having to use a subpar restroom. It always goes the same way: I walk in, have one look at the bathroom, and think "Dang, I should have gone somewhere else. But what's the point? I'm already here". But NO MORE! Now, with this app, and the help of all who contribute ratings, I will finally be able to rest in that room.
+Everyone has been through the pain of having to use a subpar restroom. It always goes the same way: I walk in, have one look at the bathroom, and think "Dang, I should have gone somewhere else. But what's the point? I'm already here". But NO MORE! Now, with this app, and the help of all who contribute ratings, I will finally be able to rest in that room.-->
 
 ## Summary of features
 
-Just what the name implies. Rate, review, and discover public restrooms on the go! Will allow you to pan around on a map and see all the available restrooms, each displaying their average rating, out of 5 stars. You will also be able to add a restroom to the map, or add a review to an existing one. You will be able to report the following information in each review:
+Rate, review, and discover public restrooms on the go! Will allow you to pan around on a map and see all the available restrooms, each displaying their average rating, out of 5 stars. You will also be able to add a restroom to the map, or add a review to an existing one. You will be able to report the following information in each review:
 
 - Overall cleanliness (out of 5 stars)
 - Toilet paper quality (out of 5 stars)
-- Number of toilets in the restroom
+- Number of toilets in the restroom (tentative name "bowl counter"?)
 - Notes about the restroom (text)
+- Maybe - filter map results by user-specified criteria
 
 In addition, the following general information will be gathered about each restroom, and asked alongside the reviewing process:
 
