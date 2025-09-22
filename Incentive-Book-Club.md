@@ -19,13 +19,20 @@ Mark Usevitch
 
 ## Roles
 Project Manager - Koby Cutler
+
 Chief Architect - Justin Strommen
+
 Frontent Development - Trevor Bond, Taylor Aydelotte
-Backend Development - Mark Usevitch, Justin Stommen
+
+Backend Development - Mark Usevitch, Justin Strommen
+
 Database Stuff - Taylor Aydelotte
+
 QA - Mark Usevitch
 
 ## Tech Stack
 Frontend - React
+
 Backend - Flask
+
 Database - MySQL/RDS
