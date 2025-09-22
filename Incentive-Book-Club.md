@@ -26,7 +26,7 @@ Frontent Development - Trevor Bond, Taylor Aydelotte
 
 Backend Development - Mark Usevitch, Justin Strommen
 
-Database Stuff - Taylor Aydelotte
+Database Management - Taylor Aydelotte
 
 QA - Mark Usevitch
 
