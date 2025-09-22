@@ -3,6 +3,7 @@
 - Matthew Felker
 - Andrew Tingey
 - Josh Klingonsmith
+- Tanner Reeve
 
 # Pitch
 The idea is to build a Meal Prep Creator application that helps users discover recipes based on the ingredients they already have at home. Users would enter their available ingredients, and the app would suggest quality recipes that incorporate them.
@@ -25,32 +26,32 @@ This project would be fun, open-ended, and practical, offering users a way to re
 # Implementation
 Implementation deals are up to the creators of the project but I imagine it being built on a traditional stack (Linux, Apache, MySQL) with a React/JavaScript frontend and a Python backend. Recommendations could come from Pinterest API, AI or another tools I may not be thinking of.
 
-# Org Chart & Roles
+# Deliverable 2: Org Chart & Roles
 
 <img width="935" height="327" alt="CS 428 Org Chart" src="https://github.com/user-attachments/assets/341fd5c9-e20c-428d-9bd4-f3953bb39e8c" />
 
 ### Chief Architect (Tanner Reeve)
 - Final word on design decisions
 - Database creation and standardization
-- Integration management between pages
+- Manage integration of pages
 
 ### Project Manager (Ethan Wagstaff)
-- Manage Communication between pages and group
+- Manage communication between page developers and group
 - Responsible for QA and Status Reports submissions
-- Assist chief architect on design decision
+- Assist Chief Architect on design decision
 
 ### Full Stack/Calendar View (Josh Klingonsmith)
-- Month/Week/Day view creation of Calendar screen
-- Summary of details from selection of calendar
+- Month/Week/Day view on Calendar screen
+- Summary view of recipes on a selected day 
 - Standard communication between planning screens
 
 ### Full Stack/Meal View (Matthew Felker)
 - API Calls to load meals in menu screen
-- Menu Browse screen and Menu Detail screen
+- Menu Browser screen and Menu Detail screen
 - Standardize calls between other screens
 
 ### Full Stack/Grocery View (Andrew Tingey)
-- Food I Have/Food to buy lists and sorting
+- Food I Have/Food To Buy lists and sorting
 - Camera scan to API to auto load groceries 
 - Standardize communication between other screens
 
@@ -60,6 +61,5 @@ Implementation deals are up to the creators of the project but I imagine it bein
 - Assist API call research
 
 ### Research & Development/External API (Ethan Wagstaff)
-- Experiment and decide on best API call for Generative AI
-- Decide best way to load menu items dynamically for users
-- 
+- Experiment and decide on best API for Generative AI features
+- Decide best way to create menu items dynamically for users
