@@ -21,6 +21,7 @@ Mark Usevitch
 ## Org Chart
 
 https://lucid.app/lucidchart/db65505f-8634-482d-b965-fa8fc2200b49/edit?invitationId=inv_e1eb8706-e3f8-442b-90a9-33e5c5733fd0
+
 <img width="474" height="356" alt="image" src="https://github.com/user-attachments/assets/d170bc08-2c31-4541-8e8d-e14dc7d87578" />
 
 
