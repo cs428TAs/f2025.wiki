@@ -7,6 +7,7 @@ Share your workout journey with friends and celebrate the highs! This semester I
 - Simple feed of 'posts' for friends you follow to see their progress
 - 'Live' Button where you can display that you are currently working out.
 - Profile Page that displays your PR's and recent workouts
+- Gym leadership board, perhaps based on location
 
 # Possible Architecture
 I envision this being most achievable as a ReactNative App that uses SQL storage for users and data and Object storage for photo and videos
