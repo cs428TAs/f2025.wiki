@@ -27,7 +27,7 @@ Implementation deals are up to the creators of the project but I imagine it bein
 
 # Org Chart & Roles
 
-<img width="1870" height="654" alt="CS 428 Org Chart" src="https://github.com/user-attachments/assets/341fd5c9-e20c-428d-9bd4-f3953bb39e8c" />
+<img width="935" height="327" alt="CS 428 Org Chart" src="https://github.com/user-attachments/assets/341fd5c9-e20c-428d-9bd4-f3953bb39e8c" />
 
 ### Chief Architect (Tanner Reeve)
 - Final word on design decisions
