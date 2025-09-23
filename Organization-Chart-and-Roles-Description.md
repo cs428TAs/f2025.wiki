@@ -3,6 +3,8 @@
 
 In our project, we hope to create an exciting and smooth web application designed just for students: this dynamic platform showcases all the local restaurants and must-visit spots that are part of student coupon deals, making campus life more delicious and fun than ever. With an intuitive map interface, instantly see each location, check real-time open hours, and simply tap on a venue name to unlock vibrant deal details.
 
+Weekly Status Report: [Weekly Status Report](https://docs.google.com/spreadsheets/d/1MzKC3D0Uqon0V4IC_7lB7G-pH09gnTqj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
+
 
 Project Manager: Clara
 * Manage communication between Backend and Frontend Engineers to complete said project
