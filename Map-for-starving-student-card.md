@@ -27,3 +27,8 @@ This web app makes student life tastier, more adventurous, and always just a cli
 - Lizzie Merrill
 - Benson Rowley
 - Kaydance Turner
+
+## Org Chart
+
+![alt](url)
+<img width="622" height="414" alt="Org chart for Map Starving" src="https://github.com/user-attachments/assets/4b086d21-0e87-4e78-8974-4ccbdfffc048" />
