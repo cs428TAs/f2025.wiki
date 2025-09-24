@@ -1,9 +1,9 @@
 # Team Members
-- Ethan Wagstaff
 - Matthew Felker
-- Andrew Tingey
 - Josh Klingonsmith
 - Tanner Reeve
+- Andrew Tingey
+- Ethan Wagstaff
 
 # Pitch
 The idea is to build a Meal Prep Creator application that helps users discover recipes based on the ingredients they already have at home. Users would enter their available ingredients, and the app would suggest quality recipes that incorporate them.
