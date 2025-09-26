@@ -11,6 +11,7 @@ I am not sure which technologies would be most useful for a project like this, s
 
 
 # Organization Chart
+![Blank diagram](https://github.com/user-attachments/assets/72e132eb-8587-47a8-8043-2fd4886fd064)
 
 # Team Members
 * Nathan Lunceford
