@@ -24,7 +24,7 @@ High Priest of Data Utilization
 - This role works in close coordination with the Maker of Things. It communicates with the chief architect about the design of the database. And it reports progress to the Project Manager.
 
 Maker of Things
-- Th Maker of Things is responsible for backend deliverables, such as database code and gameplay functionality.
+- The Maker of Things is responsible for backend deliverables, such as database code and gameplay functionality.
 - The CTO (Merica) is in charge of approving backend deliverables.
 - Works alongside High Priest of Data Utilization (Ethan) for backend deliverables.
 
