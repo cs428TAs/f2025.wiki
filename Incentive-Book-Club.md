@@ -44,3 +44,7 @@ Frontend - React
 Backend - Flask
 
 Database - MySQL/RDS
+
+
+## Status Report 1
+
