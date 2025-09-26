@@ -29,6 +29,10 @@ Maker of Things
 - The CTO (Merica) is in charge of approving backend deliverables.
 - Works alongside High Priest of Data Utilization (Ethan) for backend deliverables.
 
+Chief Architect, QA
+- Make sure software is as bug free as possible
+- Contact point for software design questions between teams
+
 # Team Members
 * Nathan Lunceford
 * Ethan Moreno
