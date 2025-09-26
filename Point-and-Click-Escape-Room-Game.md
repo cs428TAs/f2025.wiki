@@ -11,7 +11,8 @@ I am not sure which technologies would be most useful for a project like this, s
 
 
 # Organization Chart
-![Blank diagram](https://github.com/user-attachments/assets/72e132eb-8587-47a8-8043-2fd4886fd064)
+<img width="1320" height="1117" alt="Blank diagram" src="https://github.com/user-attachments/assets/ff2b134e-5945-49b5-93d7-8d3c5e2acda8" />
+
 
 Human Experience Steward
 - The human experience steward is responsible for designing and implementing the UI components, and crafting a smooth experience for the user.
