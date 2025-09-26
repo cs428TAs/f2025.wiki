@@ -11,7 +11,14 @@ I am not sure which technologies would be most useful for a project like this, s
 
 
 # Organization Chart
-Org Chart
+| Role                           | Person                         | Responsibility                                                                                                                                                 |
+|--------------------------------|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Project Manager                | Nathan Burnett                 | Makes sure project is on track and assign tasks, helps either on the front end or back end depending on the project's needs.                                 |
+| Project Architect              | Colby Weber                    | Ensures that the software is consistent for the whole project, designs both front and back end communication, leads in design decisions to allow for easy future linking of both ends of the software. |
+| Project UI Designer            | Nick McMurdie                  | Chief Designer for the front end of the project handling UI, webpage design, and all necessary assets.                                                        |
+| Project Back end Programmers   | Tanner Ellison & Helaman Lee   | Chief Designers for the back end of the project handling game logic, server logic, and the game engine.                                                       |
+| Project File Organizer & Asset Creator | Jake Edvenson          | Design front end assets and compile weekly deliverables for the team, manage the github wiki page, assist front end development where needed.                |
+
 
 # Team Members
 * Nathan Lunceford
