@@ -14,24 +14,13 @@ I am not sure which technologies would be most useful for a project like this, s
 <img width="1320" height="1117" alt="Blank diagram" src="https://github.com/user-attachments/assets/ff2b134e-5945-49b5-93d7-8d3c5e2acda8" />
 
 
-Human Experience Steward
-- The human experience steward is responsible for designing and implementing the UI components, and crafting a smooth experience for the user.
-- This role has the authority to decide how to implement UI decisions made by the Chief Architect
-- This role communicates primarily with the chief architect about design decisions. It reports progress to the project manager.
+| Role                         | Responsibilities                                  | Authority                                | Communication & Reporting                                    |
+|------------------------------|--------------------------------------------------|------------------------------------------|--------------------------------------------------------------|
+| **Human Experience Steward** | • Design & implement UI components <br> • Ensure smooth user experience | • Decide how to implement Chief Architect’s UI decisions | • Communicates with Chief Architect <br> • Reports to Project Manager |
+| **High Priest of Data Utilization** | • Architect PostgreSQL database <br> • Provide API for frontend | • Decide database structure & query optimization | • Coordinate with Maker of Things <br> • Communicate with Chief Architect <br> • Report to Project Manager |
+| **Maker of Things**          | • Backend deliverables (DB code, gameplay)        | • Deliverables approved by CTO (Merica)  | • Work with High Priest of Data Utilization (Ethan)          |
+| **Chief Architect, QA**      | • Ensure bug-free software <br> • Answer design questions across teams | • Oversee design quality & implementation | • Liaison for cross-team software design                     |
 
-High Priest of Data Utilization
-- This role is responsible for architecting and implementing our postgresSql database, as well as providing an API for the front end to communicate with it.
-- This role has the authority to make decisions about how the database is structured and how to optimize queries
-- This role works in close coordination with the Maker of Things. It communicates with the chief architect about the design of the database. And it reports progress to the Project Manager.
-
-Maker of Things
-- The Maker of Things is responsible for backend deliverables, such as database code and gameplay functionality.
-- The CTO (Merica) is in charge of approving backend deliverables.
-- Works alongside High Priest of Data Utilization (Ethan) for backend deliverables.
-
-Chief Architect, QA
-- Make sure software is as bug free as possible
-- Contact point for software design questions between teams
 
 # Team Members
 * Nathan Lunceford
