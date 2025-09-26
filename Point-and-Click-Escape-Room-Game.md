@@ -14,25 +14,15 @@ I am not sure which technologies would be most useful for a project like this, s
 <img width="1320" height="1117" alt="Blank diagram" src="https://github.com/user-attachments/assets/ff2b134e-5945-49b5-93d7-8d3c5e2acda8" />
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Role | Responsibilities | Authority | Communication & Reporting
--- | -- | -- | --
-Human Experience Steward | • Design & implement UI components  • Ensure smooth user experience | • Decide how to implement Chief Architect’s UI decisions | • Communicates with Chief Architect  • Reports to Project Manager
-High Priest of Data Utilization | • Architect PostgreSQL database  • Provide API for frontend | • Decide database structure & query optimization | • Coordinate with Maker of Things  • Communicate with Chief Architect  • Report to Project Manager
-Maker of Things | • Backend deliverables (DB code, gameplay) | • Deliverables approved by CTO (Merica) | • Work with High Priest of Data Utilization (Ethan)
-Chief Architect, QA | • Ensure bug-free software  • Answer design questions across teams | • Oversee design quality & implementation | • Liaison for cross-team software design
-Project Manager | • Coordinate Back End and Front End work  • Produce and deliver game assets | • Approve completed tasks  • Ensure features meet project standards | • Primary communication link between teams and leadership  • Provide regular updates on progress and risks
+| Role                         | Responsibilities                                  | Authority                                | Communication & Reporting                                    |
+|------------------------------|--------------------------------------------------|------------------------------------------|--------------------------------------------------------------|
+| **Human Experience Steward** | • Design & implement UI components <br> • Ensure smooth user experience | • Decide how to implement Chief Architect’s UI decisions | • Communicates with Chief Architect <br> • Reports to Project Manager |
+| **High Priest of Data Utilization** | • Architect PostgreSQL database <br> • Provide API for frontend | • Decide database structure & query optimization | • Coordinate with Maker of Things <br> • Communicate with Chief Architect <br> • Report to Project Manager |
+| **Maker of Things**          | • Backend deliverables (DB code, gameplay)        | • Deliverables approved by CTO (Merica)  | • Work with High Priest of Data Utilization (Ethan)          |
+| **Chief Architect, QA**      | • Ensure bug-free software <br> • Answer design questions across teams | • Oversee design quality & implementation | • Liaison for cross-team software design                     |
+| **Project Manager**          | • Coordinate backend & frontend work <br> • Produce game assets <br> • Approve completed tasks & ensure standards <br> • Provide updates to leadership | • Approve completed tasks before advancing | • Primary link between teams & leadership <br> • Provide regular updates |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
-Project Manager
--Coordinates Back End and Front End work while also producing game assets to support development.
--Approves completed tasks and ensures features meet project standards before advancing.
--Serves as the primary communication link between teams and leadership, providing regular updates.
 
 # Team Members
 * Nathan Lunceford
