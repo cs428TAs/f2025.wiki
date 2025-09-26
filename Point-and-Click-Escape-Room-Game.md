@@ -16,16 +16,16 @@ I am not sure which technologies would be most useful for a project like this, s
 
 <html>
 <body>
-<!--StartFragment-->
+<!--StartFragment--><html><head></head><body>
 Role | Responsibilities | Authority | Communication & Reporting
 -- | -- | -- | --
 Human Experience Steward | • Design & implement UI components  • Ensure smooth user experience | • Decide how to implement Chief Architect’s UI decisions | • Communicates with Chief Architect  • Reports to Project Manager
 High Priest of Data Utilization | • Architect PostgreSQL database  • Provide API for frontend | • Decide database structure & query optimization | • Coordinate with Maker of Things  • Communicate with Chief Architect  • Report to Project Manager
 Maker of Things | • Backend deliverables (DB code, gameplay) | • Deliverables approved by CTO (Merica) | • Work with High Priest of Data Utilization (Ethan)
 Chief Architect, QA | • Ensure bug-free software  • Answer design questions across teams | • Oversee design quality & implementation | • Liaison for cross-team software design
-Project Manager | • Coordinate Back End and Front End work while producing game assets | • Approves completed tasks and ensures features meet standards | • Acts as primary communication link between teams and leadership
+Project Manager | • Coordinate Back End and Front End work  • Produce and deliver game assets | • Approve completed tasks  • Ensure features meet project standards | • Primary communication link between teams and leadership  • Provide regular updates on progress and risks
 
-<!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
 
