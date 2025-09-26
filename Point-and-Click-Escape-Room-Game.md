@@ -29,6 +29,11 @@ Project Manager | • Coordinate Back End and Front End work  • Produce and de
 </body>
 </html>
 
+Project Manager
+-Coordinates Back End and Front End work while also producing game assets to support development.
+-Approves completed tasks and ensures features meet project standards before advancing.
+-Serves as the primary communication link between teams and leadership, providing regular updates.
+
 # Team Members
 * Nathan Lunceford
 * Ethan Moreno
