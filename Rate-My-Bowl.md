@@ -1,5 +1,5 @@
 
-# Rate My Bowl (Yelp but for Public Restrooms)
+# Rate My Bowl
 
 *Rest in That Room*™
 
@@ -31,9 +31,31 @@ In addition, the following general information will be gathered about each restr
 5. **Jisu Song**
 6. **Ethan Wait**
 
-### Organization Chart
+## Organization Chart
 
 ![OrgChart](https://cdn.discordapp.com/attachments/1417299881093234789/1419821142478295070/Rate_my_Bowl.drawio-4.png?ex=68d86cfb&is=68d71b7b&hm=ddba6d47c4554f36bb68bdfc08322521917828fb5cf0f50a61280120f08b1e94&)
+
+### Roles
+
+For the sake of initial simplicity (and to allow team members to fill specific niches as the project progresses), we have defined three roles in our organization. In the future, as project requirements and individual interests are better understood, the roles are subject to change and further specialization.
+
+Project Manager (Ryan Brinton)
+* Breaks work into tasks, sets priorities, and manages timelines
+* Oversees communication between teams
+* Receives status reporting from team members
+* Final word on ensuring product quality
+
+Chief Architect (Preston Corless)
+* Responsible for overall design of system
+* Defines system structure, technology choices, and coding guidelines
+* Provides and maintains system architecture diagrams 
+* Communicates with Product Manager and development teams
+
+Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
+* Build end-to-end software features across front and back ends
+* Design and maintain databases and APIs
+* Engage in local/dev testing (unit tests, integration testing, etc.) to ensure quality of created code
+* Communicate with Product Manager, Chief Architect, and amongst themselves to ensure conceptual integrity of written code and overall product
 
 ## Potential Implementation
 
