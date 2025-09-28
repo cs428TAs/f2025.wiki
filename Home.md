@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Incentive-Book-Club]]                           | 5
 2   | [[IronShare]]                                     | 6
 3   | [[Map for starving student card]]                 | 6
-4   | [[Rate My Bowl (Yelp but for Public Restrooms)]]  | 6 
+4   | [[Rate My Bowl]]  | 6 
 5   | [[Meal Prep Application]]                         | 5
 6   | [[Point and Click Escape Room Game]]              | 5
 ∞   | Dropped                                           | -
