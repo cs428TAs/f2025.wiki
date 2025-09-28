@@ -35,7 +35,7 @@ In addition, the following general information will be gathered about each restr
 
 ![OrgChart](https://cdn.discordapp.com/attachments/1417299881093234789/1419821142478295070/Rate_my_Bowl.drawio-4.png?ex=68d86cfb&is=68d71b7b&hm=ddba6d47c4554f36bb68bdfc08322521917828fb5cf0f50a61280120f08b1e94&)
 
-### Roles
+## Roles
 
 For the sake of initial simplicity (and to allow team members to fill specific niches as the project progresses), we have defined three roles in our organization. In the future, as project requirements and individual interests are better understood, the roles are subject to change and further specialization.
 
@@ -56,6 +56,10 @@ Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
 * Design and maintain databases and APIs
 * Engage in local/dev testing (unit tests, integration testing, etc.) to ensure quality of created code
 * Communicate with Product Manager, Chief Architect, and amongst themselves to ensure conceptual integrity of written code and overall product
+
+## Status Reports
+
+[Status Report 1 (8/20 - 8/26)](https://docs.google.com/spreadsheets/d/1MbQhfSD61lQx29Dy6MuQkEpORndf-6p5/edit?usp=drive_link&ouid=101870812871049585462&rtpof=true&sd=true)
 
 ## Potential Implementation
 
