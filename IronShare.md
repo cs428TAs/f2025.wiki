@@ -27,5 +27,4 @@ We are planning to start with a ReactNative app using Expo, initially targeting 
 <img width="1054" height="662" alt="Organization Chart for Humble" src="https://github.com/user-attachments/assets/0eeba69b-4dc0-40eb-9ea4-c7a605b519e3" />
 
 # Weekly Status Reports
-## September 27
-<img width="1416" height="597" alt="Status_Report_Sep27" src="https://github.com/user-attachments/assets/64fde2a7-48a4-42ec-9d0c-f700260062ff" />
+[September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?gid=1251733089#gid=1251733089)
