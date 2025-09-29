@@ -19,7 +19,7 @@ Introducing an exciting and smooth web application designed just for students: t
 
 This web app makes student life tastier, more adventurous, and always just a click away from a great deal.
 
-## Team Members and Role Description
+## Team Members and Role Descriptions
 
 - Clara Chan
 - Wei-Cheng Chao
