@@ -66,3 +66,33 @@ Implementation deals are up to the creators of the project but I imagine it bein
 ### Research & Development/External API (Ethan Wagstaff)
 - Experiment and decide on best API for Generative AI features
 - Decide best way to create menu items dynamically for users
+
+# Requirements
+
+First demo:
+
+Front end
+- Grocery list screen
+- List of ingredients that you’ll need for your recipes
+- List of ingredients you currently have
+- Calendar screen
+- Calendar with all of the recipes you’ve assigned dates
+- Contextual view at the bottom to show more info about the day you’ve selected
+- Meal find meals screen
+- Search for meals
+- Scrolling feature
+- Button to send ingredients to grocery list
+- Home screen screen
+
+Second Demo:
+
+- Backend API Calls
+- TDB on implementation
+- Json Calendar (done locally)
+
+Final Demo:
+
+- Favorite meals
+- Photo Feature
+- Health facts
+- Extra time for core features  
