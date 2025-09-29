@@ -42,6 +42,10 @@ Backend Development - Mark Usevitch, Justin Strommen
 - Ensure proper error handling, logging, and API security measures
 
 Database Management - Taylor Aydelotte
+- Create Database Design and create Database
+- Ensure Database is accessible to team members
+- Develop data compliance policy
+- Maintain Database performance
 
 QA - Mark Usevitch
 - Develop and execute test plans covering functionality, usability, and edge cases
