@@ -23,8 +23,40 @@ I envision this being most achievable as a ReactNative App that uses SQL storage
 # Potential Implementation
 We are planning to start with a ReactNative app using Expo, initially targeting Apple users for simplicity and wider audience range. We are discussing multiple possible databases to use that will provide us with sufficient storage and possibly provide the authentication architecture for us as well.
 
+# Potential Tech Stack
+Front-End: React-Native
+Back-End: SupaBase
+Databases: AWS/SQL
+
+
 # Organization Chart
 <img width="1054" height="662" alt="Organization Chart for Humble" src="https://github.com/user-attachments/assets/0eeba69b-4dc0-40eb-9ea4-c7a605b519e3" />
+## Roles with Descriptions
+Project Manager - Cole Strong
+- Communicate with all team members to ensure deadlines are being met and issues are being resolved.
+- Turn in the Weekly Status Reports with updated metrics and hours.
+- Communicate with external parties outside of the devTeam.
+- Wear any other hats necessary to help move the project forward.
+
+Architect - Matthew Lund
+- Design the architect to be used in the software
+- Communicate and update the design clearly as needs be throughout the project
+- Final decision for databases.
+
+QA/GateKeeper - Nicholas Chiang
+- Give the final approval for code before it is put into the software
+- Communicate effectively with the Architect to ensure code is meeting the design
+- Design the template for our coding standards.
+
+Front-End - Peter Sloan
+- Be in charge of the Front-End design, spearhead the development.
+- Lead developer of the Front-End system
+- Assign parts of Front-End to other team members to work on.
+
+Back-End - Samuel Galbraith
+- In charge of the Back-End design, spearhead development.
+- Lead dev for Back-End
+- Assign parts of Back-End to other team members to work on.
 
 # Weekly Status Reports
 [September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?gid=1251733089#gid=1251733089)
