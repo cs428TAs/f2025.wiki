@@ -35,6 +35,10 @@ Project Manager - Koby Cutler
 Chief Architect - Justin Strommen
 
 Frontend Development - Trevor Bond, Taylor Aydelotte
+- Build and style the app’s user interface for web and mobile.  
+- Connect the frontend to backend APIs to display and update data.  
+- Ensure the app works smoothly across devices and browsers.  
+- Collaborate with teammates to design, test, and refine features.  
 
 Backend Development - Mark Usevitch, Justin Strommen
 - Develop APIs for user authentication, book club management, and progress tracking
