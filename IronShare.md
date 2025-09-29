@@ -24,6 +24,7 @@ I envision this being most achievable as a ReactNative App that uses SQL storage
 We are planning to start with a ReactNative app using Expo, initially targeting Apple users for simplicity and wider audience range. We are discussing multiple possible databases to use that will provide us with sufficient storage and possibly provide the authentication architecture for us as well.
 
 # Potential Tech Stack
+
 Front-End: React-Native
 Back-End: SupaBase
 Databases: AWS/SQL
@@ -32,6 +33,7 @@ Databases: AWS/SQL
 # Organization Chart
 <img width="1054" height="662" alt="Organization Chart for Humble" src="https://github.com/user-attachments/assets/0eeba69b-4dc0-40eb-9ea4-c7a605b519e3" />
 ## Roles with Descriptions
+
 Project Manager - Cole Strong
 - Communicate with all team members to ensure deadlines are being met and issues are being resolved.
 - Turn in the Weekly Status Reports with updated metrics and hours.
