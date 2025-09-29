@@ -59,4 +59,4 @@ Backend Engineers: Benson & Kaydance
 <img width="622" height="414" alt="Org chart for Map Starving" src="https://github.com/user-attachments/assets/4b086d21-0e87-4e78-8974-4ccbdfffc048" />
 
 
-Weekly Status Report: [Weekly Status Report](https://docs.google.com/spreadsheets/d/1MzKC3D0Uqon0V4IC_7lB7G-pH09gnTqj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
+Weekly Status Report: [Week 1](https://docs.google.com/spreadsheets/d/1MzKC3D0Uqon0V4IC_7lB7G-pH09gnTqj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
