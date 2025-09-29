@@ -25,8 +25,12 @@ https://lucid.app/lucidchart/db65505f-8634-482d-b965-fa8fc2200b49/edit?invitatio
 <img width="474" height="356" alt="image" src="https://github.com/user-attachments/assets/d170bc08-2c31-4541-8e8d-e14dc7d87578" />
 
 
-## Roles
+## Roles with Descriptions
 Project Manager - Koby Cutler
+- Communicate between team members to make sure we are on the same page and have explicitly detailed conversations.
+- Fill out status report and gather data from each team member to use in the status report.
+- Keep track of deadlines and future tasks to give momentum to team and guide project in the right direction.
+- Wear whichever hats are needed to push project forward.
 
 Chief Architect - Justin Strommen
 
