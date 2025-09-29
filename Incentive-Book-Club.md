@@ -34,13 +34,20 @@ Project Manager - Koby Cutler
 
 Chief Architect - Justin Strommen
 
-Frontent Development - Trevor Bond, Taylor Aydelotte
+Frontend Development - Trevor Bond, Taylor Aydelotte
 
 Backend Development - Mark Usevitch, Justin Strommen
+- Develop APIs for user authentication, book club management, and progress tracking
+- Implement logic for features like goal calculations, user interactions, etc.
+- Ensure proper error handling, logging, and API security measures
 
 Database Management - Taylor Aydelotte
 
 QA - Mark Usevitch
+- Develop and execute test plans covering functionality, usability, and edge cases
+- Perform manual testing of new features when changes are made
+- Document and track bugs, verify fixes, and ensure issues are resolved
+- Test cross-browser compatibility, performance, and user workflows end-to-end
 
 ## Tech Stack
 Frontend - React
