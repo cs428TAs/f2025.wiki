@@ -26,12 +26,15 @@ We are planning to start with a ReactNative app using Expo, initially targeting 
 # Potential Tech Stack
 
 Front-End: React-Native
+
 Back-End: SupaBase
+
 Databases: AWS/SQL
 
 
 # Organization Chart
 <img width="1054" height="662" alt="Organization Chart for Humble" src="https://github.com/user-attachments/assets/0eeba69b-4dc0-40eb-9ea4-c7a605b519e3" />
+
 ## Roles with Descriptions
 
 Project Manager - Cole Strong
