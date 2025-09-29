@@ -34,6 +34,12 @@ Project Manager - Koby Cutler
 
 Chief Architect - Justin Strommen
 
+- Define and maintain the overall system architecture and ensure technical consistency across modules.
+- Make final decisions on technology stack, interface definitions, and project-wide design standards.
+- Provide visual summaries of architecture and meeting outcomes to improve team understanding.
+- Propose and evaluate alternative designs to support informed group discussion.
+- Communicate requirement gaps or risks to the Project Manager for resolution.
+
 Frontend Development - Trevor Bond, Taylor Aydelotte
 - Build and style the app’s user interface for web and mobile.  
 - Connect the frontend to backend APIs to display and update data.  
