@@ -6,7 +6,7 @@
 - Ethan Wagstaff
 
 # Status Reports
-- [Status Report 1](https://byu-my.sharepoint.com/:x:/g/personal/jgklingo_byu_edu/EXe8UvMA63tEn2A6o33wJtcBct_QF7DpNxGAQqtmTRYq3g?e=bUcMpD)
+- [Status Report 1](https://byu-my.sharepoint.com/:x:/g/personal/jgklingo_byu_edu/EXe8UvMA63tEn2A6o33wJtcB7JTEItTq07e9Aa0cSPB1Bg?e=VozzFd)
 
 # Pitch
 The idea is to build a Meal Prep Creator application that helps users discover recipes based on the ingredients they already have at home. Users would enter their available ingredients, and the app would suggest quality recipes that incorporate them.
