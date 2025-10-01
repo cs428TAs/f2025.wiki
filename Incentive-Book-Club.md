@@ -70,8 +70,11 @@ Backend - Flask
 
 Database - MySQL/RDS
 
-# Requirements
+## Requirements
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
 
-## Status Report 1
+# Status Reports
+### Status Report 1
 https://1drv.ms/x/c/04e7cc1b731714b9/ERVv_avQYrtCjp87ETbPuVUBKhHlXzrjUywLETiktqVKGQ?e=qe8imO
+### Status Report 2
+https://1drv.ms/x/c/04e7cc1b731714b9/ERVv_avQYrtCjp87ETbPuVUBKhHlXzrjUywLETiktqVKGQ?e=k23BFU
