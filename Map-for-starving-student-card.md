@@ -20,7 +20,7 @@ Introducing an exciting and smooth web application designed just for students: t
 This web app makes student life tastier, more adventurous, and always just a click away from a great deal.
 
 ## Deliverables
-"Map for starving student" web app requirements: [Requirements](https://docs.google.com/document/d/14qe1c3-bKmIIear6V0q7JMpdPrur2-MB/edit?usp=drive_link&ouid=115193734040142501542&rtpof=true&sd=true)
+"Map for starving student" web app requirements: [Deliverable 3](https://docs.google.com/document/d/14qe1c3-bKmIIear6V0q7JMpdPrur2-MB/edit?usp=drive_link&ouid=115193734040142501542&rtpof=true&sd=true)
 
 
 ## Team Members and Role Descriptions
