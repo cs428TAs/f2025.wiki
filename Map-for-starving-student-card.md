@@ -19,6 +19,10 @@ Introducing an exciting and smooth web application designed just for students: t
 
 This web app makes student life tastier, more adventurous, and always just a click away from a great deal.
 
+## Deliverables
+"Map for starving student" web app requirements: [Requirements](https://docs.google.com/document/d/14qe1c3-bKmIIear6V0q7JMpdPrur2-MB/edit?usp=drive_link&ouid=115193734040142501542&rtpof=true&sd=true)
+
+
 ## Team Members and Role Descriptions
 
 - Clara Chan
@@ -57,6 +61,10 @@ Backend Engineers: Benson & Kaydance
 
 ## Org Chart
 <img width="622" height="414" alt="Org chart for Map Starving" src="https://github.com/user-attachments/assets/4b086d21-0e87-4e78-8974-4ccbdfffc048" />
+
+
+
+
 
 
 Weekly Status Report: [Week 1](https://docs.google.com/spreadsheets/d/1MzKC3D0Uqon0V4IC_7lB7G-pH09gnTqj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
