@@ -32,7 +32,8 @@ I am not sure which technologies would be most useful for a project like this, s
 * Jonah Thurston
 
 # Status Reports
-[Status Report 1](https://docs.google.com/spreadsheets/d/1p0SnX71_FVFpNAMuyTYlVQfHFVkZXdfJ6mjc03wPu3c/edit?usp=sharing)\n
+[Status Report 1](https://docs.google.com/spreadsheets/d/1p0SnX71_FVFpNAMuyTYlVQfHFVkZXdfJ6mjc03wPu3c/edit?usp=sharing)
+
 [Status Report 2](https://docs.google.com/spreadsheets/d/1PVWYhEBo_PbSLdntr1MT0NLfJdJLkaWf2qk5tzoggs0/edit?usp=sharing)
 
 # Requirements
