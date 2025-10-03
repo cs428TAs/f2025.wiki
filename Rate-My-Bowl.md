@@ -58,7 +58,7 @@ Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
 * Communicate with Product Manager, Chief Architect, and amongst themselves to ensure conceptual integrity of written code and overall product
 
 ## Project Deliverables
-[Project Requirements][https://docs.google.com/document/d/1Nzwp-pNC_9AKAJPyUWR06WVOGO6hs4-zt4UMhz7UPik/edit?usp=sharing]
+[Project Requirements](https://docs.google.com/document/d/1Nzwp-pNC_9AKAJPyUWR06WVOGO6hs4-zt4UMhz7UPik/edit?usp=sharing)
 
 ## Status Reports
 
