@@ -33,7 +33,7 @@ In addition, the following general information will be gathered about each restr
 
 ## Organization Chart
 
-![OrgChart](https://imgur.com/a/OcB48dS)
+![OrgChart](https://i.imgur.com/cPb7gcT.png)
 
 ## Roles
 
