@@ -35,10 +35,10 @@ I am not sure which technologies would be most useful for a project like this, s
 [Status Report 1](https://docs.google.com/spreadsheets/d/1p0SnX71_FVFpNAMuyTYlVQfHFVkZXdfJ6mjc03wPu3c/edit?usp=sharing)
 
 # Requirements
-## Prototype Demo Features (10/27):
-## Work-in-progress Demo Features (11/27):
-## Final Demo Features (12/08):
-## Features this app will **not** have:
+### Prototype Demo Features (10/27):
+### Work-in-progress Demo Features (11/27):
+### Final Demo Features (12/08):
+### Features this app will **not** have:
 
 # PERT Chart
 pert
