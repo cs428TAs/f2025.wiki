@@ -33,7 +33,7 @@ In addition, the following general information will be gathered about each restr
 
 ## Organization Chart
 
-![OrgChart](https://cdn.discordapp.com/attachments/1417299881093234789/1419821142478295070/Rate_my_Bowl.drawio-4.png?ex=68d86cfb&is=68d71b7b&hm=ddba6d47c4554f36bb68bdfc08322521917828fb5cf0f50a61280120f08b1e94&)
+![OrgChart](https://imgur.com/a/OcB48dS)
 
 ## Roles
 
