@@ -36,9 +36,32 @@ I am not sure which technologies would be most useful for a project like this, s
 
 # Requirements
 ### Prototype Demo Features (10/27):
+* Screen artwork completed
+* Save state table created in database
+* Auth table created in database
+* Screen rendering on front end is up and running
+
 ### Work-in-progress Demo Features (11/27):
+* At least two screens set up and logic working
+* App published to internet, deployed, and accessible by URL
+* Users can save their game and reload the game by logging back in with their username and password
+* Users can create an account with a username and password
+* Inventory is stored in the database (as part of save state)
+* World state (how screens look at certain times) is stored in the database
+
 ### Final Demo Features (12/08):
+* Display a screen with interactable objects
+* Each screen links to other screens
+* Interactable objects affect world state and inventory
+* Testing has >80% line coverage
+* Game has a beginning, middle, and end (it is a working game)
+
 ### Features this app will **not** have:
+* Does not work on mobile
+* No sliding puzzles
+* Not 3D
+* No sound (unless we really want later)
+* No multiplayer
 
 # PERT Chart
 pert
