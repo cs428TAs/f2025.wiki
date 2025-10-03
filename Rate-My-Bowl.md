@@ -57,6 +57,9 @@ Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
 * Engage in local/dev testing (unit tests, integration testing, etc.) to ensure quality of created code
 * Communicate with Product Manager, Chief Architect, and amongst themselves to ensure conceptual integrity of written code and overall product
 
+## Project Deliverables
+[Project Requirements][https://docs.google.com/document/d/1Nzwp-pNC_9AKAJPyUWR06WVOGO6hs4-zt4UMhz7UPik/edit?usp=sharing]
+
 ## Status Reports
 
 1. [Status Report (9/20 - 9/26)](https://docs.google.com/spreadsheets/d/1MbQhfSD61lQx29Dy6MuQkEpORndf-6p5/edit?usp=drive_link&ouid=101870812871049585462&rtpof=true&sd=true)
