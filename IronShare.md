@@ -68,3 +68,4 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 
 # Weekly Status Reports
 [September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?gid=1251733089#gid=1251733089)
+[October 4](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?gid=1958623752#gid=1958623752)
