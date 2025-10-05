@@ -73,21 +73,21 @@ Implementation deals are up to the creators of the project but I imagine it bein
 ### First demo (all with demo data)
 - Home screen
 - Grocery list screen
-> - List of ingredients that you’ll need for your recipes
-> - List of ingredients you currently have
+   - List of ingredients that you’ll need for your recipes
+   - List of ingredients you currently have
 - Calendar screen
-> - Calendar with all of the recipes you’ve assigned dates
-> - Contextual view at the bottom to show more info about the day you’ve selected
+   - Calendar with all of the recipes you’ve assigned dates
+   - Contextual view at the bottom to show more info about the day you’ve selected
 - Find Meals screen
-> - Search for meals
-> - Scrolling feature
-> - Button to send ingredients to grocery list
+   - Search for meals
+   - Scrolling feature
+   - Button to send ingredients to grocery list
 
 ### Second Demo:
 - Replace demo data with local database access to persist data
-> - Calendar displays the meals input on other pages
-> - Grocery list saves the items you add and remembers if they are checked off or not
-> - Find Meals screen saves past recipes you've added and allows you to make them again
+   - Calendar displays the meals input on other pages
+   - Grocery list saves the items you add and remembers if they are checked off or not
+   - Find Meals screen saves past recipes you've added and allows you to make them again
 
 ### Final Demo:
 - Call external APIs, especially for generative AI features
