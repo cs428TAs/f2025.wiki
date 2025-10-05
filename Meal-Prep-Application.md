@@ -36,8 +36,8 @@ Implementation deals are up to the creators of the project but I imagine it bein
 
 ### Chief Architect (Tanner Reeve)
 - Final word on design decisions
-- Database creation and standardization
-- Manage integration of pages
+- Local database creation and standardization
+- Manage main display framework and integration of pages
 
 ### Project Manager (Ethan Wagstaff)
 - Manage communication between page developers and group
@@ -68,32 +68,34 @@ Implementation deals are up to the creators of the project but I imagine it bein
 - Experiment and decide on best API for Generative AI features
 - Decide best way to create menu items dynamically for users
 
-# Requirements
+# Deliverable 3: Requirements
 
-First demo:
-
-Front end
+### First demo (all with demo data)
+- Home screen
 - Grocery list screen
-- List of ingredients that you’ll need for your recipes
-- List of ingredients you currently have
+> - List of ingredients that you’ll need for your recipes
+> - List of ingredients you currently have
 - Calendar screen
-- Calendar with all of the recipes you’ve assigned dates
-- Contextual view at the bottom to show more info about the day you’ve selected
-- Meal find meals screen
-- Search for meals
-- Scrolling feature
-- Button to send ingredients to grocery list
-- Home screen screen
+> - Calendar with all of the recipes you’ve assigned dates
+> - Contextual view at the bottom to show more info about the day you’ve selected
+- Find Meals screen
+> - Search for meals
+> - Scrolling feature
+> - Button to send ingredients to grocery list
 
-Second Demo:
+### Second Demo:
+- Replace demo data with local database access to persist data
+> - Calendar displays the meals input on other pages
+> - Grocery list saves the items you add and remembers if they are checked off or not
+> - Find Meals screen saves past recipes you've added and allows you to make them again
 
-- Backend API Calls
-- TDB on implementation
-- Json Calendar (done locally)
+### Final Demo:
+- Call external APIs, especially for generative AI features
+- Ability to favorite meals
+- Feature to scan ingredients you have by uploading a photo of your pantry or fridge to generative AI
+- Save nutrition facts of your recipes
 
-Final Demo:
-
-- Favorite meals
-- Photo Feature
-- Health facts
-- Extra time for core features  
+### Out of Scope (Not Doing):
+- Search/add recipes from the web
+- Centralized backend (all data will be stored locally)
+- User profiles/accounts
