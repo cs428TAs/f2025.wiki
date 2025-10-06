@@ -72,6 +72,11 @@ Database - MySQL/RDS
 
 ## Requirements
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
+## PERT Chart
+https://app.creately.com/d/OBCcgWsexGQ/edit
+
+## GANT Chart
+https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true
 
 # Status Reports
 ### Status Report 1
