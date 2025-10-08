@@ -64,13 +64,11 @@ QA - Mark Usevitch
 - Test cross-browser compatibility, performance, and user workflows end-to-end
 
 ## Tech Stack
-Frontend - React
+- Frontend - React
+- Backend - Flask
+- Database - MySQL/RDS
 
-Backend - Flask
-
-Database - MySQL/RDS
-
-<img width="940" height="807" alt="CS 428 Book Club - Tech Stack" src="https://github.com/user-attachments/assets/c4e2e578-4831-440a-abe5-e56c3fd94793" />
+<img width="470" height="403" alt="CS 428 Book Club - Tech Stack" src="https://github.com/user-attachments/assets/c4e2e578-4831-440a-abe5-e56c3fd94793" />
 
 ## Requirements
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
