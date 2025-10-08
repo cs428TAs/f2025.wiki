@@ -113,10 +113,19 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 - Nov 3 – 14: Develop basic recommendation system  
   </details> <!-- End Milestone 2 — User Functionality Enhancements -->
 
+  <details><summary>Milestone 3 — Social Features and Final Polishing</summary>
+
+**Deadline:** December 8  
+**Goal:** Implement community and collaboration features for the final demo.  
+
+- Nov 18 – 21: Create book clubs  
+- Nov 27 – Dec 1: Enable joining book clubs  
+- Nov 27 – Dec 7: Fix bugs and improve quality  
+- Nov 27 – Dec 7: Build book club discussion channels  
+  </details> <!-- End Milestone 3 — Social Features and Final Polishing -->
+
 </details> <!-- End Project Timeline -->
 
-
-[Project Timeline Google Doc](https://docs.google.com/document/d/1rhQUog5Js1atgXe8S0F311sKQIXbCEOh_mAHClvoFuk/edit?tab=t.0)
 [Gantt Chart Google Spreadsheet](https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true)
 
 # Status Reports
