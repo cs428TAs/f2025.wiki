@@ -86,8 +86,8 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/f0eb458d-1293-49d3-b6ed-f5cbccc6138f" />
 
 <details><summary>Project Timeline</summary>
-<details><summary>Milestone 1 — Basic Site Functionality</summary>
 
+  <details><summary>Milestone 1 — Basic Site Functionality</summary>
 **Deadline:** October 27  
 **Goal:** Complete core site features for the first demo.  
 
@@ -98,8 +98,19 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 - Oct 16–24: Develop login/create account page  
 - Oct 16–24: Develop homepage  
 - Oct 16–24: Implement backend and API endpoints  
+  </details> <!-- End Milestone 1 — Basic Site Functionality -->
 
-</details> <!-- End Milestone 1 — Basic Site Functionality -->
+  <details><summary>Milestone 2 — User Functionality Enhancements</summary>
+**Deadline:** November 17
+**Goal:** Add personalized and interactive features for individual users.
+
+- Oct 27 – 31: Add books to personal list  
+- Oct 27 – 31: Track pages read  
+- Nov 3 – 7: Implement goal system (based on pages read)  
+- Nov 3 – 7: Establish rating system  
+- Nov 3 – 14: Develop basic recommendation system  
+  </details> <!-- End Milestone 2 — User Functionality Enhancements -->
+
 </details> <!-- End Project Timeline -->
 
 
