@@ -70,7 +70,7 @@ Backend - Flask
 
 Database - MySQL/RDS
 
-[CS 428 Book Club - Tech Stack.pdf](https://github.com/user-attachments/files/22786490/CS.428.Book.Club.-.Tech.Stack.pdf)
+<img width="940" height="807" alt="CS 428 Book Club - Tech Stack" src="https://github.com/user-attachments/assets/c4e2e578-4831-440a-abe5-e56c3fd94793" />
 
 ## Requirements
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
