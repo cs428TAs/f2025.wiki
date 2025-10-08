@@ -72,12 +72,17 @@ QA - Mark Usevitch
 
 ## Requirements
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
+
 ## PERT Chart
 https://app.creately.com/d/OBCcgWsexGQ/edit
+
 <img width="1174" height="341" alt="image" src="https://github.com/user-attachments/assets/4c8f9ae6-53b7-42cf-b507-45e7aca5e59f" />
 
 
 ## GANTT Chart
+
+<img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/f0eb458d-1293-49d3-b6ed-f5cbccc6138f" />
+
 https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true
 
 # Status Reports
