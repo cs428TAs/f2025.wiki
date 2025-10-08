@@ -85,10 +85,8 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 
 <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/f0eb458d-1293-49d3-b6ed-f5cbccc6138f" />
 
-<details>
-  <summary>Project Timeline</summary>
-
-***Milestone 1 — Basic Site Functionality***
+<details><summary>Project Timeline</summary>
+<details><summary>Milestone 1 — Basic Site Functionality</summary>
 
 **Deadline:** October 27  
 **Goal:** Complete core site features for the first demo.  
@@ -101,7 +99,8 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 - Oct 16–24: Develop homepage  
 - Oct 16–24: Implement backend and API endpoints  
 
-</details>
+</details> <!-- End Milestone 1 — Basic Site Functionality -->
+</details> <!-- End Project Timeline -->
 
 
 [Project Timeline Google Doc](https://docs.google.com/document/d/1rhQUog5Js1atgXe8S0F311sKQIXbCEOh_mAHClvoFuk/edit?tab=t.0)
