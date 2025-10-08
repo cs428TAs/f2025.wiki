@@ -70,6 +70,8 @@ Backend - Flask
 
 Database - MySQL/RDS
 
+[CS 428 Book Club - Tech Stack.pdf](https://github.com/user-attachments/files/22786490/CS.428.Book.Club.-.Tech.Stack.pdf)
+
 ## Requirements
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
 ## PERT Chart
