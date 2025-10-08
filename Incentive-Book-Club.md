@@ -85,7 +85,27 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 
 <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/f0eb458d-1293-49d3-b6ed-f5cbccc6138f" />
 
-https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true
+<details>
+  <summary>Project Timeline</summary>
+
+***Milestone 1 — Basic Site Functionality***
+
+**Deadline:** October 27  
+**Goal:** Complete core site features for the first demo.  
+
+- Oct 6–10: Create PERT and Gantt charts  
+- Oct 10–15: Architect the site structure  
+- Oct 10–15: Mock up frontend (UI design)  
+- Oct 13–15: Design and create database  
+- Oct 16–24: Develop login/create account page  
+- Oct 16–24: Develop homepage  
+- Oct 16–24: Implement backend and API endpoints  
+
+</details>
+
+
+[Project Timeline Google Doc](https://docs.google.com/document/d/1rhQUog5Js1atgXe8S0F311sKQIXbCEOh_mAHClvoFuk/edit?tab=t.0)
+[Gantt Chart Google Spreadsheet](https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true)
 
 # Status Reports
 ### Status Report 1
