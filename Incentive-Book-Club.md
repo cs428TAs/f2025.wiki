@@ -70,6 +70,8 @@ QA - Mark Usevitch
 
 <img width="470" height="403" alt="CS 428 Book Club - Tech Stack" src="https://github.com/user-attachments/assets/c4e2e578-4831-440a-abe5-e56c3fd94793" />
 
+https://lucid.app/lucidchart/f6181165-4285-4162-b9dd-b0f905a63eb1/edit?viewport_loc=-584%2C-320%2C2300%2C987%2C0_0&invitationId=inv_554defb1-ba5d-493c-99a8-f266688bef68
+
 ## Requirements
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
 
@@ -81,7 +83,7 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 
 ## GANTT Chart
 
-<img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/f0eb458d-1293-49d3-b6ed-f5cbccc6138f" />
+<img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/f0eb458d-1293-49d3-b6ed-f5cbccc6138f" />
 
 https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true
 
