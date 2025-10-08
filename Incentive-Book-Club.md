@@ -88,6 +88,7 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 <details><summary>Project Timeline</summary>
 
   <details><summary>Milestone 1 — Basic Site Functionality</summary>
+
 **Deadline:** October 27  
 **Goal:** Complete core site features for the first demo.  
 
@@ -101,8 +102,9 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
   </details> <!-- End Milestone 1 — Basic Site Functionality -->
 
   <details><summary>Milestone 2 — User Functionality Enhancements</summary>
-**Deadline:** November 17
-**Goal:** Add personalized and interactive features for individual users.
+
+**Deadline:** November 17  
+**Goal:** Add personalized and interactive features for individual users.  
 
 - Oct 27 – 31: Add books to personal list  
 - Oct 27 – 31: Track pages read  
