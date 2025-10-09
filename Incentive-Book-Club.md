@@ -171,6 +171,6 @@ https://1drv.ms/x/c/04e7cc1b731714b9/ERVv_avQYrtCjp87ETbPuVUBKhHlXzrjUywLETiktqV
 ### Status Report 2
 https://byu-my.sharepoint.com/:x:/r/personal/kobycut_byu_edu/Documents/statusreport2.xlsx?d=wb52d3c5a51354d46a11f326c2417b693&csf=1&web=1&e=USoMde&nav=MTVfe0NFRkEwNkRGLTI0QzQtNDEyMC1CNTRGLTk4NEUwRjJFMkRDQ30
 ### Status Report 3
-https://byu-my.sharepoint.com/:x:/r/personal/kobycut_byu_edu/Documents/[Book3.xlsx](https://byu-my.sharepoint.com/:x:/r/personal/kobycut_byu_edu/Documents/Book3.xlsx?d=wee261b512a414346afaf79692c9a4f4a&csf=1&web=1&e=rR69uA&nav=MTVfezY1Rjg3MzlCLTYxMTAtNDA4NC05RTExLTJDMDJENUYwQTdDQX0)?d=wee261b512a414346afaf79692c9a4f4a&csf=1&web=1&e=rR69uA&nav=MTVfezY1Rjg3MzlCLTYxMTAtNDA4NC05RTExLTJDMDJENUYwQTdDQX0
+https://byu-my.sharepoint.com/:x:/r/personal/kobycut_byu_edu/Documents/Book3.xlsx?d=wee261b512a414346afaf79692c9a4f4a&csf=1&web=1&e=rR69uA&nav=MTVfezY1Rjg3MzlCLTYxMTAtNDA4NC05RTExLTJDMDJENUYwQTdDQX0
 
 
