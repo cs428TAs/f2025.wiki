@@ -31,7 +31,9 @@ That's this wiki.
 [Org chart on Lucidchart](https://lucid.app/lucidchart/db65505f-8634-482d-b965-fa8fc2200b49/edit?invitationId=inv_e1eb8706-e3f8-442b-90a9-33e5c5733fd0)
 
 #### Roles with Descriptions
+
 <details><summary>Project Manager - Koby Cutler</summary>
+
 - Communicate between team members to make sure we are on the same page and have explicitly detailed conversations.
 - Fill out status report and gather data from each team member to use in the status report.
 - Keep track of deadlines and future tasks to give momentum to team and guide project in the right direction.
@@ -39,6 +41,7 @@ That's this wiki.
 </details> <!-- End Project Manager - Koby Cutler -->
 
 <details><summary>Chief Architect - Justin Strommen</summary>
+
 - Define and maintain the overall system architecture and ensure technical consistency across modules.
 - Make final decisions on technology stack, interface definitions, and project-wide design standards.
 - Provide visual summaries of architecture and meeting outcomes to improve team understanding.
@@ -47,6 +50,7 @@ That's this wiki.
 </details> <!-- End Chief Architect - Justin Strommen -->
 
 <details><summary>Frontend Development - Trevor Bond, Taylor Aydelotte</summary>
+
 - Build and style the app’s user interface for web and mobile.  
 - Connect the frontend to backend APIs to display and update data.  
 - Ensure the app works smoothly across devices and browsers.  
@@ -54,12 +58,14 @@ That's this wiki.
 </details> <!-- End Frontend Development - Trevor Bond, Taylor Aydelotte -->
 
 <details><summary>Backend Development - Mark Usevitch, Justin Strommen</summary>
+
 - Develop APIs for user authentication, book club management, and progress tracking
 - Implement logic for features like goal calculations, user interactions, etc.
 - Ensure proper error handling, logging, and API security measures
 </details> <!-- End Backend Development - Mark Usevitch, Justin Strommen -->
 
 <details><summary>Database Management - Taylor Aydelotte</summary>
+
 - Create Database Design and create Database
 - Ensure Database is accessible to team members
 - Develop data compliance policy
@@ -67,6 +73,7 @@ That's this wiki.
 </details> <!-- End Database Management - Taylor Aydelotte -->
 
 <details><summary>QA - Mark Usevitch</summary>
+
 - Develop and execute test plans covering functionality, usability, and edge cases
 - Perform manual testing of new features when changes are made
 - Document and track bugs, verify fixes, and ensure issues are resolved
