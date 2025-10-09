@@ -19,15 +19,19 @@ Koby Cutler
 Justin Strommen  
 Mark Usevitch  
 
+## Deliverables
 
-## Org Chart
+### Deliverable 1 - Wiki Setup
+That's this wiki.
+
+### Deliverable 2 - Org Chart
 
 https://lucid.app/lucidchart/db65505f-8634-482d-b965-fa8fc2200b49/edit?invitationId=inv_e1eb8706-e3f8-442b-90a9-33e5c5733fd0
 
 <img width="474" height="356" alt="image" src="https://github.com/user-attachments/assets/d170bc08-2c31-4541-8e8d-e14dc7d87578" />
 
 
-## Roles with Descriptions
+#### Roles with Descriptions
 Project Manager - Koby Cutler
 - Communicate between team members to make sure we are on the same page and have explicitly detailed conversations.
 - Fill out status report and gather data from each team member to use in the status report.
@@ -74,16 +78,19 @@ QA - Mark Usevitch
 
 https://lucid.app/lucidchart/f6181165-4285-4162-b9dd-b0f905a63eb1/edit?viewport_loc=-584%2C-320%2C2300%2C987%2C0_0&invitationId=inv_554defb1-ba5d-493c-99a8-f266688bef68
 
-## Requirements
+### Deliverable 3 - Requirements Document
+
 https://docs.google.com/document/d/1fbNXOSmUGJVtwbsvv46kL4STHGQ7qimd_rflHwR2r4c/edit?usp=sharing
 
-## PERT Chart
+### Deliverable 4 - PERT/Gantt
+
+#### PERT Chart
 
 <img width="1174" height="341" alt="image" src="https://github.com/user-attachments/assets/4c8f9ae6-53b7-42cf-b507-45e7aca5e59f" />
 
 https://app.creately.com/d/OBCcgWsexGQ/edit
 
-## GANTT Chart
+#### GANTT Chart
 
 <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/f0eb458d-1293-49d3-b6ed-f5cbccc6138f" />
 
@@ -129,6 +136,21 @@ https://app.creately.com/d/OBCcgWsexGQ/edit
 </details> <!-- End Project Timeline -->
 
 [Gantt Chart Google Spreadsheet](https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true)
+
+### Deliverable 5 - Architecture and Design
+TBD
+
+### Deliverable 6 - Test and SQA
+TBD
+
+### Deliverable 7 - Prototype Demo
+TBD
+
+### Deliverable 8 - WIP Demo
+TBD
+
+### Deliverable 9 - Final MVP Demo
+TBD
 
 # Status Reports
 ### Status Report 1
