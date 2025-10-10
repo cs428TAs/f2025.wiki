@@ -69,7 +69,7 @@ I am not sure which technologies would be most useful for a project like this, s
 pert
 
  # Gantt Chart
-gantt
+[Gantt Chart](https://docs.google.com/spreadsheets/d/17zfl6Ov2kzdMuItgdno5p03FKrxTtHOTYYQgjtc3h4g/edit?usp=drive_link)
 
 # Architecture and Design Document
 doc
