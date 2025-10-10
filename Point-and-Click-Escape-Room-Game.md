@@ -66,7 +66,7 @@ I am not sure which technologies would be most useful for a project like this, s
 * No multiplayer
 
 # PERT Chart
-pert
+[PERT Chart](https://lucid.app/lucidchart/f4dae3cc-786f-44fd-987b-482bd236aeec/edit?viewport_loc=3098%2C225%2C1363%2C632%2C0_0&invitationId=inv_06180db6-396b-46b8-9bc7-981a0efd3301)
 
  # Gantt Chart
 [Gantt Chart](https://docs.google.com/spreadsheets/d/17zfl6Ov2kzdMuItgdno5p03FKrxTtHOTYYQgjtc3h4g/edit?usp=drive_link)
