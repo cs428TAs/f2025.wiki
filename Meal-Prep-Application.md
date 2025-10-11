@@ -100,3 +100,8 @@ Implementation deals are up to the creators of the project but I imagine it bein
 - Search/add recipes from the web
 - Centralized backend (all data will be stored locally)
 - User profiles/accounts
+
+# Deliverable 4: Gantt and PERT Charts
+
+- [Gantt Chart](https://docs.google.com/spreadsheets/d/16Quaj8VqcA0nt9qh4PZJ8xLNrBnHspo7wPGjt6feZMY/edit?usp=sharing)
+- [PERT Chart](https://byu-my.sharepoint.com/:i:/g/personal/jgklingo_byu_edu/EUX_kQNHbJNKocrMge5yyPIBcmuc_ejOsukJCo0tN6T6kQ?e=oxOJlS)
