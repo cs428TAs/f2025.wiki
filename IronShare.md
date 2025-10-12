@@ -76,5 +76,7 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 
 # Weekly Status Reports
 [September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?usp=sharing)
+
 [October 4](https://docs.google.com/spreadsheets/d/19GWtx-ODvAcQ3PzRdich917Lilff1J7Fw5EhDr2lJkA/edit?usp=sharing)
+
 [October 11](https://docs.google.com/spreadsheets/d/1osPcxh-DdkZdka6-lY893gu2_NeDReBFmYBviH8bF0c/edit?usp=sharing)
