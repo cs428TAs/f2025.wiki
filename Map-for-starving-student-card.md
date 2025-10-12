@@ -62,10 +62,20 @@ Backend Engineers: Benson & Kaydance
 ## Org Chart
 <img width="622" height="414" alt="Org chart for Map Starving" src="https://github.com/user-attachments/assets/4b086d21-0e87-4e78-8974-4ccbdfffc048" />
 
+## Gantt Chart
+[Gantt Chart](https://drive.google.com/file/d/1_eIt9vhJy6kWhTECCkbRRhTAJWuVJsKK/view?usp=drive_link)
 
-
-
+## PERT Chart
+[PERT Chart](https://drive.google.com/file/d/1y8BcQCLW4l_rdXqymcp7mso61SVxh4_V/view?usp=drive_link)
 
 
 Weekly Status Report: [Week 1](https://docs.google.com/spreadsheets/d/1MzKC3D0Uqon0V4IC_7lB7G-pH09gnTqj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 [Week 2](https://docs.google.com/spreadsheets/d/1PWs0cNSUyKWJzEiz_srRSdDQP9Zc-JMQ/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
+[Week 3](https://docs.google.com/spreadsheets/d/1BLglqC8vODD4Jm6xnh2S1oNh6Tmdjf37/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
+
+
+
+
+
+
+
