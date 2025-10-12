@@ -68,10 +68,10 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 
 # Pert and Grantt Charts
 ## Grantt Chart
-<img width="700" height="300" alt="gantt_chart" src="https://github.com/user-attachments/assets/801e4256-652a-4c87-9f18-1cd73bd1dfc4" />
+<img width="500" height="300" alt="gantt_chart" src="https://github.com/user-attachments/assets/801e4256-652a-4c87-9f18-1cd73bd1dfc4" />
 
 ## Pert Chart
-<img width="1576" height="500" alt="pert_chart" src="https://github.com/user-attachments/assets/c8d01600-e636-46f0-8b36-50f5ab2e068d" />
+<img width="1576" height="300" alt="pert_chart" src="https://github.com/user-attachments/assets/c8d01600-e636-46f0-8b36-50f5ab2e068d" />
 
 
 # Weekly Status Reports
