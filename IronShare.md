@@ -66,6 +66,15 @@ Back-End - Samuel Galbraith
 # Requirements
 Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXhmMoGJdzvCBj9ydUGhPwQXOTTG8JF0CbS6MM/edit?usp=sharing) for our workout app.
 
+# Pert and Grantt Charts
+## Grantt Chart
+<img width="1302" height="762" alt="gantt_chart" src="https://github.com/user-attachments/assets/801e4256-652a-4c87-9f18-1cd73bd1dfc4" />
+
+## Pert Chart
+<img width="1576" height="600" alt="pert_chart" src="https://github.com/user-attachments/assets/c8d01600-e636-46f0-8b36-50f5ab2e068d" />
+
+
 # Weekly Status Reports
-[September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?gid=1251733089#gid=1251733089)
-[October 4](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?gid=1958623752#gid=1958623752)
+[September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?usp=sharing)
+[October 4](https://docs.google.com/spreadsheets/d/19GWtx-ODvAcQ3PzRdich917Lilff1J7Fw5EhDr2lJkA/edit?usp=sharing)
+[October 11](https://docs.google.com/spreadsheets/d/1osPcxh-DdkZdka6-lY893gu2_NeDReBFmYBviH8bF0c/edit?usp=sharing)
