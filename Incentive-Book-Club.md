@@ -144,6 +144,8 @@ That's this wiki.
 
 [Bookmarkd Integrations, Schemas, etc. on Lucidchart](https://lucid.app/lucidchart/f6181165-4285-4162-b9dd-b0f905a63eb1/edit?viewport_loc=783%2C2436%2C4488%2C2064%2CT-SXai74AFR7&invitationId=inv_554defb1-ba5d-493c-99a8-f266688bef68)
 
+[Bookmarkd UI Design](https://linter-taste-58254777.figma.site/)
+
 #### Tech Stack
 - Frontend - React
 - Backend - Flask
