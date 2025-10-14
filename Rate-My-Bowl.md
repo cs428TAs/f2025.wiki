@@ -62,7 +62,7 @@ Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
 [PERT Chart](https://drive.google.com/file/d/1AtcM1isCAik8Gb4DHm88H7pnrZ60tzJy/view?usp=sharing)<br>
 [Gantt Chart - PDF](https://drive.google.com/file/d/1GBJty6HDLWi-26onpJAqJtAPFe19tXQN/view?usp=sharing)<br>
 [Gantt Chart - Interactive (download file, then open at https://www.onlinegantt.com/#/gantt)](https://drive.google.com/file/d/1B2leHp45X_gH2tvgb-rP4cRWtOUVgUzt/view?usp=sharing)<br>
-[Architecture Diagram](https://docs.google.com/presentation/d/1K3H5UXKMeqFhqwU96nhvsA-eAh_S9MNSJrwIoO43qDU/edit?usp=sharing)<br>
+[Architecture Design Document](https://docs.google.com/document/d/1L3bJ8pGhQPyelcij_8AozptQp-8dGKfsxh_5itKBpbw/edit?usp=sharing)<br>
 
 ## Status Reports
 
