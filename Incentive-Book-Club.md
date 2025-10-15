@@ -146,6 +146,9 @@ That's this wiki.
 
 [Bookmarkd UI Design](https://linter-taste-58254777.figma.site/)
 
+[Bookmarkd Database Design]<img width="782" height="346" alt="image" src="https://github.com/user-attachments/assets/a165f77e-d671-4d6e-aeaa-025d994937c7" />
+
+
 #### Tech Stack
 - Frontend - React
 - Backend - Flask
