@@ -105,3 +105,6 @@ Implementation deals are up to the creators of the project but I imagine it bein
 
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/16Quaj8VqcA0nt9qh4PZJ8xLNrBnHspo7wPGjt6feZMY/edit?usp=sharing)
 - [PERT Chart](https://byu-my.sharepoint.com/:i:/g/personal/jgklingo_byu_edu/EUX_kQNHbJNKocrMge5yyPIBcmuc_ejOsukJCo0tN6T6kQ?e=oxOJlS)
+
+# Deliverable 5: Architecture and Design Document
+- [Architecture Doc](https://docs.google.com/document/d/1FRte7xN5Ao_5KtPhPFcYjRtJs3w5866WQprN7FPZshk/edit?usp=sharing)
