@@ -76,7 +76,7 @@ I am not sure which technologies would be most useful for a project like this, s
 [Gantt Chart](https://docs.google.com/spreadsheets/d/17zfl6Ov2kzdMuItgdno5p03FKrxTtHOTYYQgjtc3h4g/edit?usp=drive_link)
 
 # Architecture and Design Document
-[Architecture and design document](https://docs.google.com/document/d/1biC8rqbbD9ZcWtOGXZBKyyCbSejvLJ1CKr2jpUwtnqo/edit?tab=t.0#heading=h.b27100ufgwkv)
+[Architecture and Design Document](https://docs.google.com/document/d/1biC8rqbbD9ZcWtOGXZBKyyCbSejvLJ1CKr2jpUwtnqo/edit?tab=t.0#heading=h.b27100ufgwkv)
 
 # Testing Plan
 plan
