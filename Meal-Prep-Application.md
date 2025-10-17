@@ -107,4 +107,4 @@ Implementation deals are up to the creators of the project but I imagine it bein
 - [PERT Chart](https://byu-my.sharepoint.com/:i:/g/personal/jgklingo_byu_edu/EUX_kQNHbJNKocrMge5yyPIBcmuc_ejOsukJCo0tN6T6kQ?e=oxOJlS)
 
 # Deliverable 5: Architecture and Design Document
-- [Architecture Doc](https://byu-my.sharepoint.com/:w:/g/personal/jgklingo_byu_edu/EV_q465Rn0pOoFQB7rFbdwgBv1te71EEBLhaB9dNoOlDQw?e=sixpHz)
+- [Architecture and Design Document](https://byu-my.sharepoint.com/:w:/g/personal/jgklingo_byu_edu/EV_q465Rn0pOoFQB7rFbdwgBv1te71EEBLhaB9dNoOlDQw?e=sixpHz)
