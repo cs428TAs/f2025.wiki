@@ -69,7 +69,7 @@ Backend Engineers: Benson & Kaydance
 [PERT Chart](https://drive.google.com/file/d/1yVAP0kwi9M0BOdVp121MvlO5utMj-f2k/view?usp=sharing)
 
 ## Architecture and Design Document
-[Arc and Design document](https://drive.google.com/file/d/1yVAP0kwi9M0BOdVp121MvlO5utMj-f2k/view?usp=sharing)
+[Arc and Design document](https://drive.google.com/file/d/1QW2rLBwc1lGou_MyJlNEj7AUkvr2IjSY/view?usp=drive_link)
 
 
 Weekly Status Report: [Week 1](https://docs.google.com/spreadsheets/d/1MzKC3D0Uqon0V4IC_7lB7G-pH09gnTqj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
@@ -77,8 +77,6 @@ Weekly Status Report: [Week 1](https://docs.google.com/spreadsheets/d/1MzKC3D0Uq
 [Week 3](https://docs.google.com/spreadsheets/d/1BLglqC8vODD4Jm6xnh2S1oNh6Tmdjf37/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 [Week 4](https://docs.google.com/spreadsheets/d/1bCYdu79wu5qg397E5mGYodUgkIyvNPUs/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 
-
-https://drive.google.com/file/d/1QW2rLBwc1lGou_MyJlNEj7AUkvr2IjSY/view?usp=drive_link
 
 
 
