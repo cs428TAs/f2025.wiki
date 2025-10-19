@@ -73,6 +73,13 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 ## Pert Chart
 <img width="1576" height="300" alt="pert_chart" src="https://github.com/user-attachments/assets/c8d01600-e636-46f0-8b36-50f5ab2e068d" />
 
+# Architecture and Design
+## Database
+<img width="1136" height="648" alt="Database" src="https://github.com/user-attachments/assets/49a78425-517e-47f0-84ab-f4f240f9d411" />
+
+## Architecture
+<img width="783" height="578" alt="Architecture" src="https://github.com/user-attachments/assets/e9a9110f-31fe-43c9-9f70-00d6f2037ee4" />
+
 
 # Weekly Status Reports
 [September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?usp=sharing)
@@ -80,3 +87,5 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 [October 4](https://docs.google.com/spreadsheets/d/19GWtx-ODvAcQ3PzRdich917Lilff1J7Fw5EhDr2lJkA/edit?usp=sharing)
 
 [October 11](https://docs.google.com/spreadsheets/d/1osPcxh-DdkZdka6-lY893gu2_NeDReBFmYBviH8bF0c/edit?usp=sharing)
+
+[October 18](https://docs.google.com/spreadsheets/d/121_OHAbXD2kGT6juyi5uPdMiQLNjE3TKKGxCzXnpkVc/edit?usp=sharing)
