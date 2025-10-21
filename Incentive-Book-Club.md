@@ -140,7 +140,7 @@ That's this wiki.
 [Gantt Chart Google Spreadsheet](https://docs.google.com/spreadsheets/d/1XvEihYNfIaXvu2J3XSMhTY0WLA7oKC3k/edit?usp=sharing&ouid=110490014366364688351&rtpof=true&sd=true)
 
 ### Deliverable 5 - Architecture and Design
-[Bookmarkd Architecture and Design Considerations](https://docs.google.com/document/d/1jcT1yCLJn0Y2TaVE7WAx6SvAXo9FduyUxs58oj7M_2g/edit?tab=t.0#heading=h.w7dbzf5kz4j7)
+[Bookmarkd Architecture and Design Considerations](https://docs.google.com/document/d/1jcT1yCLJn0Y2TaVE7WAx6SvAXo9FduyUxs58oj7M_2g/edit?tab=t.0#heading=h.w7dbzf5kz4j7) \
 
 [BookMarkd - Architecture and Design.pdf](https://github.com/user-attachments/files/23024798/BookMarkd.-.Architecture.and.Design.pdf)
 
