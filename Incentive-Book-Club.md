@@ -142,10 +142,14 @@ That's this wiki.
 ### Deliverable 5 - Architecture and Design
 [Bookmarkd Architecture and Design Considerations](https://docs.google.com/document/d/1jcT1yCLJn0Y2TaVE7WAx6SvAXo9FduyUxs58oj7M_2g/edit?tab=t.0#heading=h.w7dbzf5kz4j7)
 
-[BookMarkd - Architecture and Design.pdf](https://github.com/user-attachments/files/23024798/BookMarkd.-.Architecture.and.Design.pdf)
+[PDF](https://github.com/user-attachments/files/23024798/BookMarkd.-.Architecture.and.Design.pdf)
 
 
 [Bookmarkd Integrations, Schemas, etc. on Lucidchart](https://lucid.app/lucidchart/f6181165-4285-4162-b9dd-b0f905a63eb1/edit?viewport_loc=783%2C2436%2C4488%2C2064%2CT-SXai74AFR7&invitationId=inv_554defb1-ba5d-493c-99a8-f266688bef68)
+
+[PDF](https://github.com/user-attachments/files/23024839/CS.428.Book.Club.-.API.Architecture.pdf)
+
+
 
 [Bookmarkd UI Design](https://linter-taste-58254777.figma.site/)
 
