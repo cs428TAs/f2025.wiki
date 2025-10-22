@@ -19,6 +19,10 @@ Koby Cutler
 Justin Strommen  
 Mark Usevitch  
 
+## Source Code
+For team member convenience here's the repo with the source code.  
+[BookMarkd Source Code Repo](https://github.com/kobycut/BookMarkd)
+
 ## Deliverables
 
 ### Deliverable 1 - Wiki Setup
@@ -166,7 +170,7 @@ That's this wiki.
 [Tech Stack Page of Lucidchart Architecture Document](https://lucid.app/lucidchart/f6181165-4285-4162-b9dd-b0f905a63eb1/edit?viewport_loc=-584%2C-320%2C2300%2C987%2C0_0&invitationId=inv_554defb1-ba5d-493c-99a8-f266688bef68)
 
 ### Deliverable 6 - Test and SQA
-TBD
+[Test Plan & Software Quality Assurance (SQA)](https://docs.google.com/document/d/1ZKokZd2kXh4_w66niiw_Ly_uIdRX7Yw7niDKKZKhOeE/edit?usp=sharing)
 
 ### Deliverable 7 - Prototype Demo
 TBD
