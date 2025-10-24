@@ -82,5 +82,4 @@ I am not sure which technologies would be most useful for a project like this, s
 [Architecture and Design Document](https://docs.google.com/document/d/1biC8rqbbD9ZcWtOGXZBKyyCbSejvLJ1CKr2jpUwtnqo/edit?tab=t.0#heading=h.b27100ufgwkv)
 
 # Testing Plan
-plan
-
+[Testing and SQA document] https://docs.google.com/document/d/1-pGpZ5C-5T2dOxCIK5nWWiFHDmX9oTDU_cOVkOyqOfc/edit?tab=t.0
