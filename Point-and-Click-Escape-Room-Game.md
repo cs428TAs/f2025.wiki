@@ -40,6 +40,9 @@ I am not sure which technologies would be most useful for a project like this, s
 
 [Status Report 4](https://docs.google.com/spreadsheets/d/15mVfnPQ73EwkFRzfbA5iD30aliUhhQ_AvIBY0BYzEtc/edit?usp=sharing)
 
+[Status Report 5](https://docs.google.com/spreadsheets/d/1SNTiDswjUY5W7zjjDnSanwKv_FAckdfy9-49Cx7LlNk/edit?gid=0#gid=0)
+
+
 # Requirements
 ### Prototype Demo Features (10/27):
 * Screen artwork completed
