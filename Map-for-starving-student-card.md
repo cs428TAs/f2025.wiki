@@ -71,12 +71,15 @@ Backend Engineers: Benson & Kaydance
 ## Architecture and Design Document
 [Arc and Design document](https://drive.google.com/file/d/1QW2rLBwc1lGou_MyJlNEj7AUkvr2IjSY/view?usp=drive_link)
 
+## Testing and Quality Assurance Plan
+[Testing and Quality Assurance Plan](https://drive.google.com/file/d/1fFmIo18069KIwx-2DYj2fmayT0e0T-B1/view?usp=sharing)
+
 
 Weekly Status Report: [Week 1](https://docs.google.com/spreadsheets/d/1MzKC3D0Uqon0V4IC_7lB7G-pH09gnTqj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 [Week 2](https://docs.google.com/spreadsheets/d/1PWs0cNSUyKWJzEiz_srRSdDQP9Zc-JMQ/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 [Week 3](https://docs.google.com/spreadsheets/d/1BLglqC8vODD4Jm6xnh2S1oNh6Tmdjf37/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 [Week 4](https://docs.google.com/spreadsheets/d/1bCYdu79wu5qg397E5mGYodUgkIyvNPUs/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
-
+[Week 5](https://docs.google.com/spreadsheets/d/18yLV2S47n_aDMWmWfGMxBlydrkVHkYhw/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 
 
 
