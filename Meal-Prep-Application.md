@@ -110,3 +110,6 @@ Implementation deals are up to the creators of the project but I imagine it bein
 
 # Deliverable 5: Architecture and Design Document
 - [Architecture and Design Document](https://byu-my.sharepoint.com/:w:/g/personal/jgklingo_byu_edu/EV_q465Rn0pOoFQB7rFbdwgBv1te71EEBLhaB9dNoOlDQw?e=sixpHz)
+
+# Deliverable 6: SQA Testing
+- [SQA Testing](https://byu.box.com/s/vdbqrflqc7szr9rouit6er17jseg3ph3)
