@@ -80,6 +80,8 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 ## Architecture
 <img width="783" height="578" alt="Architecture" src="https://github.com/user-attachments/assets/e9a9110f-31fe-43c9-9f70-00d6f2037ee4" />
 
+# Quality Assurance Plan
+[QA Plan](https://docs.google.com/document/d/10Fwfb80Pe42MvdjO-r248wo5m7NgOoE9zjw5IpHvs-Y/edit?usp=drivesdk)
 
 # Weekly Status Reports
 [September 27](https://docs.google.com/spreadsheets/d/1nlBfaa_A3-Sk73Y-2nfWY7WT-yZI09g7NA8f48w9Fx4/edit?usp=sharing)
