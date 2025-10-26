@@ -63,6 +63,7 @@ Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
 [Gantt Chart - PDF](https://drive.google.com/file/d/1GBJty6HDLWi-26onpJAqJtAPFe19tXQN/view?usp=sharing)<br>
 [Gantt Chart - Interactive (download file, then open at https://www.onlinegantt.com/#/gantt)](https://drive.google.com/file/d/1B2leHp45X_gH2tvgb-rP4cRWtOUVgUzt/view?usp=sharing)<br>
 [Architecture Design Document](https://docs.google.com/document/d/1L3bJ8pGhQPyelcij_8AozptQp-8dGKfsxh_5itKBpbw/edit?usp=sharing)<br>
+[Test Plan & SQA Document](https://docs.google.com/document/d/18om4-CyDtWrDQ7X8Fgrl_0Gkbihq-eES-cb16Dn9vMo/edit?usp=sharing)<br>
 
 ## Status Reports
 
@@ -70,6 +71,7 @@ Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
 2. [Status Report (9/27 - 10/3)](https://docs.google.com/spreadsheets/d/1oQh0u-9dSoY0JM3qxWaMJBVM8OvJFN4X/edit?usp=drive_link&ouid=101870812871049585462&rtpof=true&sd=true)
 3. [Status Report (10/4 - 10/10)](https://docs.google.com/spreadsheets/d/1eQkNWrw95C6b2hSTpIvKpwKG-Atd9yWp/edit?usp=sharing&ouid=101870812871049585462&rtpof=true&sd=true)
 4. [Status Report (10/11 - 10/17)](https://docs.google.com/spreadsheets/d/1OT8a5ZTc7U48NBy6p9u2Fnq0PK6ZxzUr/edit?usp=sharing&ouid=101870812871049585462&rtpof=true&sd=true)
+4. [Status Report (10/18 - 10/24)](https://docs.google.com/spreadsheets/d/1MGW_JdC854DSTwD6ucbLBgOL1ef38RvV/edit?usp=sharing&ouid=101870812871049585462&rtpof=true&sd=true)
 
 ## Potential Implementation
 
