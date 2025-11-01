@@ -11,6 +11,7 @@
 - [Status Report 3](https://byu-my.sharepoint.com/:x:/g/personal/jgklingo_byu_edu/ETn3kRKgeqZDtoe3tskEztABVsO23YMp8zYKg0Jg8flAoA?e=PpwOk8)
 - [Status Report 4](https://byu.box.com/s/nnflmr11vc3tg3f953aourm49s5rve7b)
 - [Status Report 5](https://byu-my.sharepoint.com/:x:/g/personal/jgklingo_byu_edu/EVI_0FbdN8ZPvKYWSvU-uIUBD_v9tG8PhlTKq2rpwlKdAg?e=aP0XNV)
+- [Status Report 6](https://byu.box.com/s/8pd94xob2c32t7i50v32z44b04gsgwot)
 
 # Pitch
 The idea is to build a Meal Prep Creator application that helps users discover recipes based on the ingredients they already have at home. Users would enter their available ingredients, and the app would suggest quality recipes that incorporate them.
