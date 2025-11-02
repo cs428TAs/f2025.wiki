@@ -72,6 +72,7 @@ Full-Stack Engineers (Ethan Alvey, Keaton Folsom, Jisu Song, Ethan Wait)
 3. [Status Report (10/4 - 10/10)](https://docs.google.com/spreadsheets/d/1eQkNWrw95C6b2hSTpIvKpwKG-Atd9yWp/edit?usp=sharing&ouid=101870812871049585462&rtpof=true&sd=true)
 4. [Status Report (10/11 - 10/17)](https://docs.google.com/spreadsheets/d/1OT8a5ZTc7U48NBy6p9u2Fnq0PK6ZxzUr/edit?usp=sharing&ouid=101870812871049585462&rtpof=true&sd=true)
 4. [Status Report (10/18 - 10/24)](https://docs.google.com/spreadsheets/d/1MGW_JdC854DSTwD6ucbLBgOL1ef38RvV/edit?usp=sharing&ouid=101870812871049585462&rtpof=true&sd=true)
+5. [Status Report (10/25 - 10/31)](https://docs.google.com/spreadsheets/d/1kZFiW5zNVy1-d1oZmKbfKSPqyuKwR7im/edit?usp=sharing&ouid=101870812871049585462&rtpof=true&sd=true)
 
 ## Potential Implementation
 
