@@ -44,6 +44,8 @@ I am not sure which technologies would be most useful for a project like this, s
 
 [Status Report 6](https://docs.google.com/spreadsheets/d/1xg07AAtiu_RxxTa02Zed-Q6gpBYn8eoalh-54k4Twag/edit?usp=sharing)
 
+[Status Report 7](https://docs.google.com/spreadsheets/d/1uCv3o4_7qcveUU7_bYnkfvmcBhD1c14KfDk_lg-yZMs/edit?usp=sharing)
+
 
 # Requirements
 ### Prototype Demo Features (10/27):
