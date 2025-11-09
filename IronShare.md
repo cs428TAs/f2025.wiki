@@ -95,3 +95,5 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 [October 25](https://docs.google.com/spreadsheets/d/18SDJgiMGTgbDCDPS4Lbn-s1qlWrgT9Eg8sfCM7m9QcA/edit?usp=drivesdk)
 
 [November 1](https://docs.google.com/spreadsheets/d/1iLfzwymx34Anh-0RJ4QnL8F3XMfhPEqcXPiiqMO8Mp8/edit?usp=sharing)
+
+[November 8](https://docs.google.com/spreadsheets/d/1OGDUr5Dpda53-qSf43-S4hM4Y6IvN-DYSC_8I71h6c0/edit?usp=sharing)
