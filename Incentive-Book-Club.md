@@ -202,3 +202,6 @@ https://byu-my.sharepoint.com/:x:/g/personal/kobycut_byu_edu/EZFgD07P0p9JpFLLCua
 
 ### Status Report 7
 https://byu-my.sharepoint.com/:x:/g/personal/kobycut_byu_edu/Eb7mRipKrZJFkfybVfNOQVwB8G3maFAMZ7fPwe3VuGRuGw?e=uyqQUi&nav=MTVfezMxMjg5QjYzLTg5RTktNDc0MS04Q0M0LUY4OEYzRTQ5RDk2NH0
+
+### Status Report 8
+https://byu-my.sharepoint.com/:x:/g/personal/kobycut_byu_edu/Ed6FvrwF-UBBvPFLXlHOl1QBSOXBitw8eCFQPm-H-CXt1w?e=rGzM5G&nav=MTVfe0Q2M0JFRDUyLTdGMzctNDg4MC1CRTdCLTVGODk1QzY0QUQ4MX0
