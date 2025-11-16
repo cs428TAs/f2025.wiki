@@ -82,4 +82,4 @@ Weekly Status Report: [Week 1](https://docs.google.com/spreadsheets/d/1MzKC3D0Uq
 [Week 5](https://docs.google.com/spreadsheets/d/18yLV2S47n_aDMWmWfGMxBlydrkVHkYhw/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 [Week 6](https://docs.google.com/spreadsheets/d/1g0H7G6Xt-gOQJGMbGNXfQCvMegvFnwmV/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
 [Week 7](https://docs.google.com/spreadsheets/d/1mPDEHaemQpqn-fDm921Ged-uHKKwKdGj/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
-
+[Week 8](https://docs.google.com/spreadsheets/d/1FQZKCXpQ5R0oRAnOyKAPphRvAPaqcXYe/edit?usp=sharing&ouid=115193734040142501542&rtpof=true&sd=true)
