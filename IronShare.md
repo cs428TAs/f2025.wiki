@@ -97,3 +97,5 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 [November 1](https://docs.google.com/spreadsheets/d/1iLfzwymx34Anh-0RJ4QnL8F3XMfhPEqcXPiiqMO8Mp8/edit?usp=sharing)
 
 [November 8](https://docs.google.com/spreadsheets/d/1OGDUr5Dpda53-qSf43-S4hM4Y6IvN-DYSC_8I71h6c0/edit?usp=sharing)
+
+[November 15](https://docs.google.com/spreadsheets/d/1f1jnSfbQIO9LxlJIMrDtN12L1QIgWMuF4y75ivfrhFs/edit?usp=sharing)
