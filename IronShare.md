@@ -101,3 +101,5 @@ Here is the proposed [requirements](https://docs.google.com/document/d/1FxujqDXh
 [November 15](https://docs.google.com/spreadsheets/d/1f1jnSfbQIO9LxlJIMrDtN12L1QIgWMuF4y75ivfrhFs/edit?usp=sharing)
 
 [November 22](https://docs.google.com/spreadsheets/d/1Gca7d2-eLuefAudGUd69RKY5yU2o7qwHS9BHyVaBlq0/edit?usp=sharing)
+
+[Decemember 9](https://docs.google.com/spreadsheets/d/1B5Is0JI6t0XdWWCCLDaA50_p2dy1Iw1ywonaYRtnMR4/edit?usp=sharing)
